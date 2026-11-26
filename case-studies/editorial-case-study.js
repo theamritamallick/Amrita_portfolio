@@ -29,6 +29,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     sections.forEach((section) => observer.observe(section));
 
+    // Keep first section active at page top
+    window.addEventListener('scroll', () => {
+      if (window.scrollY < 200 && sections.length) {
+        updateActiveLink(sections[0].id);
+      }
+    }, { passive: true });
+
     function updateActiveLink(id) {
       if (!id) return;
       tocLinks.forEach((link) => {

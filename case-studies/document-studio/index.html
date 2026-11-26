@@ -18,19 +18,21 @@
        ========================================= -->
   <header class="cs-top-bar" role="banner">
     <a href="../../index.html" class="cs-breadcrumb">
-      <span class="back-arrow">←</span> Work <span style="opacity: 0.4;">/</span> <span class="project-title-crumb">Document Studio</span>
+      <span class="back-arrow">←</span> Work <span class="crumb-sep">/</span> <span class="project-title-crumb">Document Studio</span>
     </a>
     <div class="cs-top-actions">
-      <a href="../../index.html#contact" class="cs-contact-pill">Get in touch</a>
+      <button class="cs-theme-icon-btn" aria-label="Theme indicator" title="Theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
     </div>
   </header>
 
   <!-- =========================================
-       MAIN 2-COLUMN LAYOUT
+       MAIN 12-COLUMN SWISS LAYOUT
        ========================================= -->
   <div class="cs-layout-container">
 
-    <!-- LEFT STICKY TABLE OF CONTENTS -->
+    <!-- LEFT STICKY TABLE OF CONTENTS (Cols 1-2) -->
     <aside class="cs-toc-sidebar" aria-label="Table of Contents">
       <ul class="cs-toc-list">
         <li><a href="#overview" class="cs-toc-link is-active">Overview</a></li>
@@ -44,21 +46,30 @@
       </ul>
     </aside>
 
-    <!-- RIGHT MAIN CONTENT COLUMN -->
+    <!-- RIGHT MAIN CONTENT COLUMN (Cols 3-10) -->
     <main class="cs-main-content">
+
+      <!-- HERO COVER BANNER (16:9 Aspect Video with Sunset Gradient) -->
+      <div class="cs-hero-banner" role="img" aria-label="Document Studio Project Cover">
+        <div class="cs-hero-banner-inner">
+          <div class="cs-hero-badge">B2B SaaS &bull; AI Workflow</div>
+          <h2 class="cs-hero-title">Document Studio</h2>
+          <p class="cs-hero-subtitle">Intelligent document creation &amp; templatisation</p>
+        </div>
+      </div>
 
       <!-- HERO ARTICLE HEADER -->
       <section class="cs-article-header">
         <h1 class="cs-main-title">Rethinking high-velocity document workflows</h1>
         <p class="cs-main-subtitle">
-          Turning tangled enterprise document drafting, editing, and templatisation into unified product experience.
+          Turning tangled enterprise document drafting, editing, and templatisation into a unified product experience.
         </p>
 
         <!-- Metadata Grid -->
         <div class="cs-metadata-grid">
           <div class="cs-meta-col">
             <span class="cs-meta-label">Role</span>
-            <span class="cs-meta-value">Product Designer </span>
+            <span class="cs-meta-value">Product Designer</span>
           </div>
           <div class="cs-meta-col">
             <span class="cs-meta-label">Timeline</span>
@@ -92,16 +103,31 @@
 
       <!-- SECTION 1: OVERVIEW -->
       <section class="cs-section" id="overview">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">Overview</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">What should modern document creation feel like?</h2>
+        <h2 class="cs-section-heading">What should modern document creation feel like?</h2>
+        <p class="cs-body-p">
+          Clinical research teams often spend hours manually transferring structured study data into predefined document templates, formatting content, validating information, and preparing files for submission through external regulatory portals. This repetitive process creates operational overhead and takes valuable time away from more critical research activities.
+        </p>
+        <p class="cs-body-p">
+          <strong>Document Studio</strong> is an AI-powered document editor which aims to streamline this workflow through an intelligent, chat-based editing experience that enables teams to interact with documents, generate structured content, and refine templates using AI.
+        </p>
+
+        <!-- 3-Column Product Strategy Execution (Like Rachel Chen) -->
+        <div class="cs-strategy-grid">
+          <div class="cs-strategy-col">
+            <p class="cs-strategy-title">Product Strategy</p>
+            <p class="cs-strategy-desc">Eliminating manual data transfer between research notebooks and rigid enterprise regulatory portals.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <p class="cs-strategy-title">Prototyping &amp; Testing</p>
+            <p class="cs-strategy-desc">Rapidly testing chat-based canvas interactions, smart block insertion, and live template synthesis.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <p class="cs-strategy-title">Iterating with Feedback</p>
+            <p class="cs-strategy-desc">Continuously validating drafting velocity and compliance ergonomics with real clinical research teams.</p>
+          </div>
         </div>
-        <p class="cs-body-p">
-          Clinical research teams often spend hours manually transferring structured study data into predefined document templates, formatting content, validating information, and preparing files for submission through external regulatory portals. This repetitive process creates operational overhead and takes valuable time away from more critical research activitie
-        </p>
-        <p class="cs-body-p">
-          <strong>Document Studio</strong> an AI-powered document editor which aims to streamline this workflow through an intelligent, chat-based editing experience that enables teams to interact with documents, generate structured content, and refine templates using AI.
-        </p>
 
         <!-- Featured Prototype Video Mockup -->
         <div class="cs-media-card">
@@ -116,12 +142,11 @@
 
       <!-- SECTION 2: THE PROBLEM -->
       <section class="cs-section" id="problem">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">The Problem</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">The Document Stack is broken across silos</h2>
-        </div>
+        <h2 class="cs-section-heading">The Document Stack is broken across silos</h2>
         <p class="cs-body-p">
-          When observing legal, financial, and operations teams, we found that document generation is never an isolated writing task. It is a multi-layered pipeline trapped between rigid legacy software and disconnected communication channels.
+          When observing clinical, legal, and operational research teams, we found that document generation is never an isolated writing task. It is a multi-layered pipeline trapped between rigid legacy software and disconnected communication channels.
         </p>
 
         <!-- System Stack Diagram (Like OpenAI "THE STACK" component) -->
@@ -142,17 +167,16 @@
         <div class="cs-callout-card">
           <h4>The Core Churn: Context Fragmentation</h4>
           <p>
-            Users were repeatedly copy-pasting figures between financial calculators, spreadsheets, and Word documents. A single typo meant restarting entire multi-sign-off approval cycles.
+            Users were repeatedly copy-pasting figures between study trackers, spreadsheets, and Word documents. A single typo meant restarting entire multi-sign-off approval cycles.
           </p>
         </div>
       </section>
 
       <!-- SECTION 3: THE SOLUTION -->
       <section class="cs-section" id="solution">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">The Solution</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">A unified canvas with live data synchronization</h2>
-        </div>
+        <h2 class="cs-section-heading">A unified canvas with live data synchronization</h2>
         <p class="cs-body-p">
           We designed Document Studio with three guiding principles:
         </p>
@@ -166,7 +190,7 @@
           <div class="cs-insight-item">
             <h3 class="cs-insight-title">2. Zero-Copy Data Binding</h3>
             <p class="cs-insight-desc">
-              Numbers, charts, and terms link directly to master data repositories, updating in real time with comprehensive change audits.
+              Numbers, charts, and terms link directly to master study repositories, updating in real time with comprehensive change audits.
             </p>
           </div>
         </div>
@@ -174,10 +198,9 @@
 
       <!-- SECTION 4: CORE FLOWS -->
       <section class="cs-section" id="core-flows">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">Core Flows</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">Streamlining drafting to sign-off in four gestures</h2>
-        </div>
+        <h2 class="cs-section-heading">Streamlining drafting to sign-off in four gestures</h2>
         <p class="cs-body-p">
           By analyzing the end-to-end journey from initial template selection to final stakeholder distribution, we consolidated 14 distinct legacy dialogs into one unified sidebar drawer with live canvas previews.
         </p>
@@ -188,7 +211,7 @@
             <img src="../../assets/images/prototype_thumb.png" alt="Document Studio Workflow Navigation" />
             <div style="padding: 14px 16px; font-size: 0.88rem; color: #4b5563;">
               <strong>Step 1: Intelligent Template Matcher</strong><br />
-              Smart tagging surfaces relevant contract clauses based on previous corporate deals.
+              Smart tagging surfaces relevant protocol clauses based on previous clinical studies.
             </div>
           </div>
           <div class="photo-item">
@@ -203,12 +226,11 @@
 
       <!-- SECTION 5: USER RESEARCH & INSIGHTS -->
       <section class="cs-section" id="research">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">User Insights</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">Key takeaways from user testing &amp; discovery</h2>
-        </div>
+        <h2 class="cs-section-heading">Key takeaways from user testing &amp; discovery</h2>
         <p class="cs-body-p">
-          We conducted contextual inquiries and usability walkthroughs with 12 enterprise product leads and operations specialists. Two central user insights shaped our interaction model:
+          We conducted contextual inquiries and usability walkthroughs with 12 enterprise product leads and clinical research specialists. Two central user insights shaped our interaction model:
         </p>
 
         <div class="cs-insights-grid">
@@ -229,15 +251,14 @@
 
       <!-- SECTION 6: PROTOTYPING & MOTION -->
       <section class="cs-section" id="prototyping">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">Prototyping and Testing</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">Testing and iterating with feedback</h2>
-        </div>
+        <h2 class="cs-section-heading">Testing and iterating with feedback</h2>
         <p class="cs-body-p">
           We got users to try these prototypes, observed how they navigated the interface, how they felt during multi-step drafting, and gathered qualitative feedback across multiple iteration cycles.
         </p>
 
-        <div class="cs-media-card" style="text-align: center; background: #fafafa; border: 1px solid var(--cs-border);">
+        <div class="cs-media-card" style="text-align: center; background: #fafafa;">
           <img src="../../assets/videos/Document-studio-users.gif" alt="User testing and feedback sessions for Document Studio" style="max-width: 100%; height: auto; border-radius: var(--cs-radius-sm); display: inline-block;" />
           <div class="cs-media-caption">
             <strong>User Testing &amp; Feedback:</strong> Observing interaction ergonomics and cognitive flow during live usability walkthroughs.
@@ -254,26 +275,24 @@
 
       <!-- SECTION 7: DESIGN DECISIONS -->
       <section class="cs-section" id="decisions">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">Design Decisions</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">Crafting a calm, readable enterprise design system</h2>
-        </div>
+        <h2 class="cs-section-heading">Crafting a calm, readable enterprise design system</h2>
         <p class="cs-body-p">
           Every typographic size, border weight, and surface shade was tuned to minimize eye fatigue during 8-hour continuous drafting sessions:
         </p>
-        <ul style="padding-left: 20px; line-height: 1.8; color: var(--cs-text-body); font-size: 1.05rem;">
-          <li><strong>Warm Paper Surfaces:</strong> Subtle off-white backgrounds (`#f9f9fb`) instead of harsh pure white to protect visual stamina.</li>
-          <li><strong>Terracotta Accent Markers:</strong> Intentional, restrained color accents (`#e05320`) guide eye-scanning to primary action triggers without visual noise.</li>
+        <ul style="padding-left: 20px; line-height: 1.8; color: var(--cs-text-body); font-size: 1rem;">
+          <li><strong>Warm Paper Surfaces:</strong> Subtle off-white backgrounds (`#fbfbfa`) with soft grain instead of harsh pure white to protect visual stamina.</li>
+          <li><strong>Terracotta Accent Markers:</strong> Intentional, restrained color accents (`#e65f2e`) guide eye-scanning to active sections without visual noise.</li>
           <li><strong>Progressive Disclosure:</strong> Secondary tools and metadata remain tucked in collapsible side drawers until summoned via quick keyboard shortcuts.</li>
         </ul>
       </section>
 
       <!-- SECTION 8: REFLECTION & NEXT STEPS -->
       <section class="cs-section" id="reflection">
+        <div class="cs-hairline"></div>
         <span class="cs-section-kicker">Reflection</span>
-        <div class="cs-heading-with-marker">
-          <h2 class="cs-section-heading">Looking ahead</h2>
-        </div>
+        <h2 class="cs-section-heading">Looking ahead</h2>
         <p class="cs-body-p">
           Document Studio demonstrated that enterprise tools don't have to be clunky or bloated to be powerful. By pairing disciplined information architecture with high-craft frontend engineering, complex workflow applications can feel as calm and fluid as consumer software.
         </p>
@@ -297,4 +316,3 @@
   <script src="../editorial-case-study.js"></script>
 </body>
 </html>
-
