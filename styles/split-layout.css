@@ -446,47 +446,49 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 0.9rem;
-  font-weight: 600;
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 400;
   color: #1a1a1a;
   letter-spacing: -0.01em;
 }
 
 .feed-craft-tags .dot {
-  color: rgba(50, 64, 79, 0.3);
-  font-size: 0.75rem;
+  color: #e65f2e;
+  font-size: 0.7rem;
 }
 
 .feed-nav-actions {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
+  gap: 18px;
 }
 
 .feed-nav-link {
-  font-size: 0.88rem;
-  font-weight: 500;
-  color: rgba(50, 64, 79, 0.68);
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: rgba(50, 64, 79, 0.72);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .feed-nav-link:hover {
-  color: #1a1a1a;
+  color: #e65f2e;
 }
 
 .feed-nav-cta {
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
   color: #1a1a1a;
   text-decoration: none;
-  padding: 6px 14px;
+  padding: 5px 16px;
   border-radius: 999px;
-  border: 1px solid rgba(50, 64, 79, 0.14);
+  border: 1px solid rgba(50, 64, 79, 0.16);
   background: #ffffff;
   cursor: pointer;
   transition: all 0.2s ease;
-  font-family: inherit;
 }
 
 .feed-nav-cta:hover {
@@ -1001,7 +1003,7 @@
     justify-content: center;
     align-items: center;
     gap: 6px 10px;
-    font-size: 0.82rem;
+    font-size: 1.05rem;
     line-height: 1.4;
     text-align: center;
     width: 100%;
