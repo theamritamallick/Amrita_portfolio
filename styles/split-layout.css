@@ -1012,9 +1012,10 @@
 
   .feed-nav-actions {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 14px;
+    gap: 10px 14px;
     width: 100%;
   }
 
@@ -1135,8 +1136,13 @@
 
 @media (max-width: 480px) {
   .portfolio-split-wrapper {
-    padding: 16px 12px 48px;
+    padding: 14px 12px 48px;
     gap: 24px;
+  }
+
+  .portfolio-sidebar {
+    padding: 20px 16px;
+    border-radius: 18px;
   }
 
   .sidebar-brand {

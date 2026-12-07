@@ -718,6 +718,7 @@ body.editorial-case-study::after {
 
   .cs-main-content {
     grid-column: 1;
+    gap: 40px;
   }
 
   .cs-metadata-grid {
@@ -731,7 +732,8 @@ body.editorial-case-study::after {
   }
 
   .cs-metrics-grid {
-    gap: 32px;
+    flex-wrap: wrap;
+    gap: 24px 32px;
   }
 
   .cs-metric-number {
@@ -746,5 +748,50 @@ body.editorial-case-study::after {
   .cs-photo-grid-2 {
     grid-template-columns: 1fr;
     gap: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cs-top-bar {
+    padding: 12px 16px;
+  }
+
+  .cs-breadcrumb {
+    font-size: 14px;
+    gap: 5px;
+  }
+
+  .cs-hero-banner {
+    aspect-ratio: 4 / 3;
+    min-height: 210px;
+  }
+
+  .cs-hero-banner-inner {
+    padding: 20px 16px;
+    gap: 8px;
+  }
+
+  .cs-hero-title {
+    font-size: 2rem;
+  }
+
+  .cs-stack-diagram {
+    padding: 20px 14px;
+  }
+
+  .cs-stack-level {
+    padding: 8px 12px;
+    font-size: 12.5px;
+  }
+
+  .cs-footer-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding-top: 28px;
+  }
+
+  .cs-footer-link[style*="text-align: right"] {
+    text-align: left !important;
   }
 }

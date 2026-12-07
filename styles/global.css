@@ -859,6 +859,19 @@ main {
 }
 
 @media (max-width: 768px) {
+  .about-minimalist-pill {
+    flex-direction: column;
+    text-align: center;
+    border-radius: 22px;
+    padding: 22px 18px;
+    gap: 14px;
+  }
+
+  .about-pill-text {
+    text-align: center;
+    font-size: 0.96rem;
+  }
+
   .impact-grid {
     grid-template-columns: 1fr;
   }
