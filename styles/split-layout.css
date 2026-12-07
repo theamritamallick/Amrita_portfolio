@@ -54,13 +54,13 @@
 }
 
 .sidebar-brand {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: clamp(1.9rem, 2.3vw, 2.3rem);
-  font-weight: 700;
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: clamp(2.25rem, 2.7vw, 2.75rem);
+  font-weight: 400;
   color: #1a1a1a;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   margin: 0;
-  line-height: 1.15;
+  line-height: 1.08;
 }
 
 .brand-dot {
@@ -68,9 +68,11 @@
 }
 
 .sidebar-role {
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: rgba(50, 64, 79, 0.62);
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-style: italic;
+  font-size: 1.08rem;
+  font-weight: 400;
+  color: #e65f2e;
   margin: 4px 0 0;
   letter-spacing: -0.01em;
 }
@@ -718,13 +720,13 @@
 }
 
 .card-corner-title {
-  font-family: 'Canela', serif;
-  font-size: clamp(1.2rem, 1.5vw, 1.45rem);
-  font-weight: 600;
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: clamp(1.35rem, 1.7vw, 1.65rem);
+  font-weight: 400;
   color: #ffffff;
   margin: 0;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
 }
 
 /* Chic CTA Pill */
@@ -806,8 +808,9 @@
 }
 
 .learning-section-feed .learning-header h2 {
-  font-family: 'Canela', serif;
-  font-size: clamp(1.8rem, 2.2vw, 2.2rem);
+  font-family: 'Instrument Serif', 'Canela', Georgia, serif;
+  font-size: clamp(2rem, 2.5vw, 2.45rem);
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 8px;
 }
@@ -899,13 +902,13 @@
 
   .sidebar-brand {
     text-align: center;
-    font-size: clamp(2rem, 7vw, 2.5rem);
+    font-size: clamp(2.3rem, 8vw, 2.8rem);
     width: 100%;
   }
 
   .sidebar-role {
     text-align: center;
-    font-size: 0.95rem;
+    font-size: 1.08rem;
     width: 100%;
   }
 
