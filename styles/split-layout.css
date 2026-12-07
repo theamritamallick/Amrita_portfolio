@@ -481,20 +481,21 @@
   font-family: 'Instrument Serif', 'Canela', Georgia, serif;
   font-size: 1.05rem;
   font-weight: 400;
-  color: #1a1a1a;
+  color: #fbfbfa;
   text-decoration: none;
-  padding: 5px 16px;
+  padding: 6px 18px;
   border-radius: 999px;
-  border: 1px solid rgba(50, 64, 79, 0.16);
-  background: #ffffff;
+  border: 1px solid #1a1a1a;
+  background: #1a1a1a;
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .feed-nav-cta:hover {
-  background: #1a1a1a;
+  background: #e65f2e;
   color: #ffffff;
-  border-color: #1a1a1a;
+  border-color: #e65f2e;
+  transform: translateY(-1px);
 }
 
 /* =========================================
