@@ -504,6 +504,52 @@ body.editorial-case-study::after {
   margin: 0;
 }
 
+/* Problem vs Solution Visual Distinction */
+.cs-callout-card.is-problem {
+  background: rgba(230, 95, 46, 0.045);
+  border-color: rgba(230, 95, 46, 0.22);
+}
+
+.cs-callout-card.is-solution {
+  background: rgba(22, 163, 74, 0.055);
+  border-color: rgba(22, 163, 74, 0.28);
+}
+
+.cs-ps-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.cs-ps-header h4 {
+  margin: 0;
+}
+
+.cs-ps-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cs-ps-circle.is-problem {
+  background: rgba(230, 95, 46, 0.14);
+  color: #e65f2e;
+  border: 1px solid rgba(230, 95, 46, 0.35);
+}
+
+.cs-ps-circle.is-solution {
+  background: #16a34a;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.25);
+}
+
 /* Insights 2-Col Grid */
 .cs-insights-grid {
   display: grid;
