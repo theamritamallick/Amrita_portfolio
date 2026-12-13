@@ -1,958 +1,588 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ICICI CIB Banking SAAS - Case Study</title>
-    <!-- Using Inter for that sharp, neo-grotesque editorial feel -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICICI CIB Banking SAAS - Case Study | Amrita Mallick</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../../styles/editorial-case-study.css" />
 </head>
-<body>
+<body class="editorial-case-study">
 
-    <!-- Glass Header (Copied exactly from home screen) -->
-    <header class="nav">
-      <div class="nav-inner">
-        <button class="mobile-menu-toggle" aria-label="Toggle menu">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-        <nav class="nav-links">
-           <a href="../../index.html" class="nav-link">Home</a>
-          <div class="dropdown">
-           <a href="../../index.html#projects" class="nav-link">Projects</a>
-           
+  <!-- =========================================
+       TOP BREADCRUMB BAR
+       ========================================= -->
+  <header class="cs-top-bar" role="banner">
+    <a href="../../index.html" class="cs-breadcrumb">
+      <span class="back-arrow">←</span> Work <span class="crumb-sep">/</span> <span class="project-title-crumb">ICICI Corporate Banking</span>
+    </a>
+    <div class="cs-top-actions">
+      <button class="cs-theme-icon-btn" aria-label="Theme indicator" title="Theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </header>
 
-<ul class="dropdown-menu">
-<li><a href="../home-mechanic-crm/index.html">CRM SAAS</a></li>
-<li><a href="./index.html">ICICI CIB Banking SAAS</a></li>
-<li><a href="../icici-design-system/index.html">ICICI design system</a></li>
-          </ul>
+  <!-- =========================================
+       MAIN 12-COLUMN SWISS LAYOUT
+       ========================================= -->
+  <div class="cs-layout-container">
 
-</div>
-          <a href="../../assets/Amrita_Mallick_UX_designer_resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link">Resume</a>
-          <a href="#contact" class="nav-link nav-cta contact-trigger" role="button">Contact me</a>
-        </nav>
+    <!-- LEFT STICKY TABLE OF CONTENTS (Cols 1-2) -->
+    <aside class="cs-toc-sidebar" aria-label="Table of Contents">
+      <ul class="cs-toc-list">
+        <li><a href="#overview" class="cs-toc-link is-active">Project Overview</a></li>
+        <li><a href="#modules" class="cs-toc-link">Key Modules &amp; Impact</a></li>
+        <li><a href="#fd-context" class="cs-toc-link">Corporate FD Context</a></li>
+        <li><a href="#before-after" class="cs-toc-link">Transforming FD Booking</a></li>
+        <li><a href="#cross-sell" class="cs-toc-link">Driving Cross-Sell</a></li>
+        <li><a href="#process" class="cs-toc-link">Process</a></li>
+        <li><a href="#personas" class="cs-toc-link">User Personas</a></li>
+        <li><a href="#scoping" class="cs-toc-link">Case Scoping</a></li>
+        <li><a href="#experience-gaps" class="cs-toc-link">Experience Gaps</a></li>
+        <li><a href="#ecosystem-impact" class="cs-toc-link">Ecosystem Impact</a></li>
+      </ul>
+    </aside>
+
+    <!-- RIGHT MAIN CONTENT COLUMN (Cols 3-10) -->
+    <main class="cs-main-content">
+
+      <!-- HERO COVER BANNER -->
+      <div class="cs-hero-banner" role="img" aria-label="ICICI Corporate Internet Banking Cover">
+        <div class="cs-hero-banner-inner">
+          <div class="cs-hero-badge">Professional Project &bull; Enterprise Fintech</div>
+          <h2 class="cs-hero-title">ICICI CIB</h2>
+          <p class="cs-hero-subtitle">Corporate Internet Banking SAAS</p>
+        </div>
       </div>
-    </header>
 
-    <!-- Content adhering to Brutalist Grid System -->
-    <main id="case-study-content">
-        
-        <!-- Hero Section -->
-        <section class="section-line-bottom grid-container">
-            <div class="border-right px-main py-main flex-col-center">
-                <div style="width: 100%;">
-                    <span class="label-text">(Professional project)</span>
-                    <h1 class="mega-text">ICICI<br>CIB</h1>
-                    <p class="body-large py-sm">Corporate Internet Banking SAAS</p>
-                </div>
+      <!-- HERO ARTICLE HEADER -->
+      <section class="cs-article-header">
+        <h1 class="cs-main-title">ICICI Corporate Internet Banking (CIB)</h1>
+        <p class="cs-main-subtitle">
+          Designing high-stakes financial workflows for enterprise users — improving clarity and decision-making across Fixed Deposit (FD) creation, approval, and closure flows in a complex multi-user banking system.
+        </p>
+
+        <!-- Metadata Grid -->
+        <div class="cs-metadata-grid">
+          <div class="cs-meta-col">
+            <span class="cs-meta-label">Project Type</span>
+            <span class="cs-meta-value">Professional Project</span>
+          </div>
+          <div class="cs-meta-col">
+            <span class="cs-meta-label">Domain</span>
+            <span class="cs-meta-value">Corporate Internet Banking SAAS</span>
+          </div>
+          <div class="cs-meta-col">
+            <span class="cs-meta-label">Role</span>
+            <span class="cs-meta-value">UX Designer</span>
+          </div>
+          <div class="cs-meta-col">
+            <span class="cs-meta-label">Focus</span>
+            <span class="cs-meta-value">FD Creation, Approval, Closure &amp; OD Cross-Sell</span>
+          </div>
+        </div>
+
+        <!-- Hero Dashboard Screen (Natural Aspect Ratio) -->
+        <div class="cs-media-card" id="lottie-cib-hero" style="margin-top: 8px;">
+          <img src="../../assets/images/CIB/Dashmock.png" alt="CIB Dashboard on Laptop" />
+        </div>
+      </section>
+
+      <!-- SECTION 1: PROJECT OVERVIEW -->
+      <section class="cs-section" id="overview">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">(Introduction)</span>
+        <h2 class="cs-section-heading">Project Overview</h2>
+        <p class="cs-body-p">
+          Corporate Internet Banking (CIB) is a specialized online banking platform tailored for businesses, organizations, and institutions (non-individual customers)
+        </p>
+        <p class="cs-body-p">
+          It enables companies from small enterprises to large corporations to access, manage, and transact on their business accounts securely over the internet, 24/7
+        </p>
+        <p class="cs-body-p">
+          Supports initiator&ndash;approver workflows (one user initiates, another approves payments), audit trails, role-based access, 2-factor authentication, and transaction limits for robust security.
+        </p>
+
+        <div class="cs-media-card">
+          <img src="../../assets/images/CIB/Dashboardexplain.png" alt="Detailed dashboard breakdown of ICICI Corporate Internet Banking" />
+        </div>
+
+        <h3 class="cs-sub-heading" style="margin-top: 12px;">Difference between Corporate &amp; Retail Internet Banking</h3>
+        <div class="cs-insights-grid">
+          <div class="cs-callout-card">
+            <h4>Corporate Internet Banking</h4>
+            <ul class="cs-list">
+              <li><strong>001</strong> &mdash; Commercial firms for business purposes</li>
+              <li><strong>002</strong> &mdash; Employees share the same account ID and password</li>
+              <li><strong>003</strong> &mdash; Transactions require approval workflows to keep corporate funds in check</li>
+            </ul>
+          </div>
+          <div class="cs-callout-card">
+            <h4>Retail Internet Banking</h4>
+            <ul class="cs-list">
+              <li><strong>001</strong> &mdash; Individuals for regular, day-to-day transactions</li>
+              <li><strong>002</strong> &mdash; Every customer has a different ID and password</li>
+              <li><strong>003</strong> &mdash; Does not need any approval as only a single individual tracks their funds</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: KEY MODULES & IMPACT -->
+      <section class="cs-section" id="modules">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Key Modules &amp; Impact</span>
+        <h2 class="cs-section-heading">Key Modules &amp; Impact</h2>
+        <p class="cs-body-p">
+          Worked across multiple high-stakes financial workflows within ICICI Corporate Internet Banking (CIB), focusing on improving clarity, efficiency, and business outcomes.
+        </p>
+
+        <div class="cs-media-card">
+          <img src="../../assets/images/CIB/cib-overview.png" alt="ICICI Corporate Internet Banking Overview" />
+        </div>
+
+        <div class="cs-insights-grid">
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">01</span>
+            <h3 class="cs-insight-title">Fixed Deposit (FD) Creation - Maker Flow</h3>
+            <p class="cs-insight-desc">Designed a structured, step-by-step flow to reduce ambiguity and prevent high-value input errors, improving clarity in transaction initiation.</p>
+          </div>
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">02</span>
+            <h3 class="cs-insight-title">FD Approval - Maker&ndash;Checker / Checker Flow</h3>
+            <p class="cs-insight-desc">Simplified multi-user approval workflows by clearly defining task ownership and status visibility, enabling faster and more confident decision-making.</p>
+          </div>
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">03</span>
+            <h3 class="cs-insight-title">FD Closure - Maker Flow</h3>
+            <p class="cs-insight-desc">Redesigned closure journeys to reduce friction and guide users through critical financial decisions with better clarity and control.</p>
+          </div>
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">04</span>
+            <h3 class="cs-insight-title">FD Closure Approval - Multi-role Flow</h3>
+            <p class="cs-insight-desc">Improved approval visibility and reduced confusion in closure workflows across different user roles.</p>
+          </div>
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">05</span>
+            <h3 class="cs-insight-title">Cross-Sell: Overdraft (OD) against FD</h3>
+            <p class="cs-insight-desc">Introduced a decision layer during FD closure to offer OD as an alternative, enabling banks to retain funds and support revenue growth.</p>
+          </div>
+          <div class="cs-insight-item">
+            <span class="cs-ba-tag is-after" style="margin-bottom: 0;">06</span>
+            <h3 class="cs-insight-title">OD Journey (RBI Compliant Design)</h3>
+            <p class="cs-insight-desc">Iterated 13+ times to design a compliant OD experience aligned with RBI guidelines, balancing regulatory constraints with usability.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: FIXED DEPOSIT CONTEXT & ROLE -->
+      <section class="cs-section" id="fd-context">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Context &amp; Role</span>
+        <h2 class="cs-section-heading">Fixed Deposits are one of the most fundamental yet high-impact financial products in corporate banking making their usability critical to both user success and business outcomes.</h2>
+
+        <div class="cs-strategy-grid">
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">01 / Product Introduction</span>
+            <h3 class="cs-strategy-title">Understanding Corporate FDs</h3>
+            <p class="cs-strategy-desc">Fixed Deposits (FDs) are a core financial product that allow businesses to invest surplus funds for a fixed tenure in exchange for guaranteed returns.</p>
+            <p class="cs-strategy-desc">In a corporate banking context, FDs are not just savings instruments, they are part of a broader treasury strategy, where enterprises manage liquidity, optimize returns, and balance risk across financial instruments.</p>
+            <p class="cs-strategy-desc">Unlike retail FDs, corporate FDs involve higher transaction values, multi-level approvals, and integration with other financial services such as overdrafts and credit facilities.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">02 / Business Context</span>
+            <h3 class="cs-strategy-title">Generating Revenue</h3>
+            <p class="cs-strategy-desc">Fixed Deposits play a critical role in a bank's financial ecosystem. Deposited funds are utilized by banks to lend at higher interest rates, creating a margin between borrowing and lending, making FDs a key contributor to revenue generation.</p>
+            <p class="cs-strategy-desc">In corporate banking, higher deposit values and longer tenures make FDs especially valuable, not only for revenue but also for strengthening long-term customer relationships.</p>
+            <p class="cs-strategy-desc">Additionally, FDs act as a gateway for cross-selling financial products such as loans, overdrafts against deposits, and treasury services further increasing customer lifetime value.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">03 / My Role</span>
+            <h3 class="cs-strategy-title">Designing the Experience</h3>
+            <p class="cs-strategy-desc">As a UX Designer working on ICICI Corporate Internet Banking (CIB), I was responsible for improving the end-to-end Fixed Deposit booking experience within a complex enterprise environment.</p>
+            <p class="cs-strategy-desc">My work involved identifying usability challenges in the existing flow, restructuring the experience to reduce cognitive load, and introducing decision-support mechanisms such as real-time financial feedback and guided inputs.</p>
+            <p class="cs-strategy-desc">I collaborated with cross-functional teams to ensure that the redesigned experience aligned with both user needs and business objectives, particularly around improving discoverability, conversion, and product adoption.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: BEFORE & AFTER COMPARISON -->
+      <section class="cs-section" id="before-after">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Before &amp; After</span>
+        <h2 class="cs-section-heading">Transforming Fixed Deposit Booking Experience</h2>
+        <p class="cs-body-p">
+          From a complex, form-heavy workflow to a guided, insight-driven investment experience
+        </p>
+
+        <!-- Before (Full-width natural aspect ratio so screen details stay vivid) -->
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag">Before</span>
+          <p style="margin-bottom: 16px;">A fragmented, form-heavy interface that required users to manually interpret financial inputs, leading to high cognitive load and decision uncertainty</p>
+          <div class="cs-media-card" style="margin-bottom: 20px;">
+            <img src="../../assets/images/CIB/Fd_form.webp" alt="Before - ICICI Legacy UI" loading="lazy" decoding="async" />
+          </div>
+          <h4>Key issues</h4>
+          <ul class="cs-list">
+            <li>Overloaded form with multiple fields and unclear hierarchy</li>
+            <li>No real-time feedback on returns or maturity value</li>
+            <li>Critical inputs (tenure, interest type) lacked guidance</li>
+            <li>Decision-making required external calculation or prior knowledge</li>
+            <li>Poor visibility of outcomes &rarr; low user confidence</li>
+          </ul>
+        </div>
+
+        <!-- After (Full-width natural aspect ratio) -->
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag is-after">After</span>
+          <p style="margin-bottom: 16px;">A guided, user-centric flow that simplifies decision-making through contextual insights and real-time financial feedback</p>
+          <div class="cs-media-card" style="margin-bottom: 20px;">
+            <img src="../../assets/images/CIB/FixedDepo.png" alt="After - Contextual popup UI" loading="lazy" decoding="async" />
+          </div>
+          <h4>Key improvements</h4>
+          <ul class="cs-list">
+            <li>Structured layout with clear grouping and progressive input flow</li>
+            <li>Real-time maturity value and interest breakdown displayed upfront</li>
+            <li>Recommended tenure options to support faster decisions</li>
+            <li>Integrated financial feedback &rarr; no need for external calculation</li>
+            <li>Improved clarity and trust through transparent outcomes</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECTION 5: DRIVING CROSS-SELL -->
+      <section class="cs-section" id="cross-sell">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Cross-Sell Strategy</span>
+        <h2 class="cs-section-heading">Driving Cross-Sell Through Contextual Decision Moments</h2>
+
+        <p class="cs-body-p">
+          Earlier, access to Overdraft (OD) against Fixed Deposit was buried within navigation under credit options, making it highly dependent on prior user awareness.
+        </p>
+        <p class="cs-body-p"><strong>This created two key limitations:</strong></p>
+        <ul class="cs-list">
+          <li>Only users already aware of OD could discover it</li>
+          <li>Users closing FDs were not prompted to consider OD as an alternative liquidity option</li>
+        </ul>
+
+        <div class="cs-media-card">
+          <img src="../../assets/images/CIB/ODagainstFD2.webp" alt="Overdraft against FD flow" loading="lazy" decoding="async" />
+        </div>
+
+        <h3 class="cs-sub-heading" style="margin-top: 12px;">Problem &amp; Solution</h3>
+        <div class="cs-insights-grid">
+          <div class="cs-callout-card">
+            <h4>Problem</h4>
+            <p>OD against FD, despite being a high-value credit product, suffered from low discoverability and was disconnected from key user decision moments.</p>
+          </div>
+          <div class="cs-callout-card">
+            <h4>Solution</h4>
+            <p>Instead of treating OD as a separate feature, it was repositioned as a decision-support option integrated directly within the FD closure flow.</p>
+          </div>
+        </div>
+
+        <div class="cs-callout-card">
+          <h4>Design Approach</h4>
+          <p>By fundamentally altering when the Overdraft option is presented, we leveraged the context of the FD closure to re-route intent, capturing users right when they are making significant liquidity transitions.</p>
+        </div>
+
+        <div class="cs-media-card">
+          <img src="../../assets/images/CIB/CloseFD.webp" alt="Close FD decision flow" loading="lazy" decoding="async" />
+        </div>
+
+        <h3 class="cs-sub-heading" style="margin-top: 12px;">Key Interventions</h3>
+        <div class="cs-media-card">
+          <img src="../../assets/images/CIB/CloseFD_mockup.webp" alt="Close FD Mockup" loading="lazy" decoding="async" />
+        </div>
+
+        <div class="cs-strategy-grid">
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">01</span>
+            <h4 class="cs-strategy-title">Loss visibility</h4>
+            <p class="cs-strategy-desc">Clearly highlighted the financial loss incurred on premature FD closure.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">02</span>
+            <h4 class="cs-strategy-title">Alternative recommendation</h4>
+            <p class="cs-strategy-desc">Introduced OD against FD as a viable option to access liquidity without breaking the deposit.</p>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">03</span>
+            <h4 class="cs-strategy-title">Real-time comparison</h4>
+            <p class="cs-strategy-desc">Enabled users to compare outcomes between closing FD vs taking OD.</p>
+          </div>
+        </div>
+
+        <div class="cs-quote-card" style="margin-top: 12px;">
+          <span class="cs-ba-tag is-after" style="margin-bottom: 0;">Core Selling Point &bull; Behavioral Insight</span>
+          <p class="cs-body-p">
+            Leveraged <strong>loss aversion</strong> by making potential financial loss explicit, encouraging users to reconsider their decision and evaluate a more optimal alternative. People intrinsically resist 'breaking' an asset due to the mental accounting of loss, but are extremely receptive to leveraging it as 'collateral' framing it seamlessly as a smart financial maneuver.
+          </p>
+        </div>
+
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag is-after">Results Delivered</span>
+          <h4>Impact</h4>
+          <ul class="cs-list">
+            <li>Improved discoverability of OD against FD at a critical decision point.</li>
+            <li>Enabled users to make financially informed decisions in real time.</li>
+            <li>Increased likelihood of cross-sell by aligning product exposure with user intent.</li>
+            <li>Reduced premature FD closures by natively offering a better alternative.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECTION 6: PROCESS -->
+      <section class="cs-section" id="process">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">(01) Process</span>
+        <h2 class="cs-section-heading">Process</h2>
+        <p class="cs-body-p">
+          A structured, stepped approach to bring clarity to the Corporate Internet Banking ecosystem.
+        </p>
+
+        <div class="cs-strategy-grid">
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">01</span>
+            <h3 class="cs-strategy-title">Discovery</h3>
+            <p class="cs-strategy-desc">We begin by uncovering the core business needs, conducting thorough user research, and establishing a robust design system to define the visual blueprint.</p>
+            <span class="cs-meta-label" style="margin-top: 4px;">Research - Branding - Design System</span>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">02</span>
+            <h3 class="cs-strategy-title">Design</h3>
+            <p class="cs-strategy-desc">Translating findings into tangible interfaces. We formulate user journeys, architect the information structure, and craft high-fidelity website designs.</p>
+            <span class="cs-meta-label" style="margin-top: 4px;">User Experience - UI / IA</span>
+          </div>
+          <div class="cs-strategy-col">
+            <span class="cs-ba-tag is-after">03</span>
+            <h3 class="cs-strategy-title">Delivery</h3>
+            <p class="cs-strategy-desc">Finalizing the solution and handing it over to the development team, while incorporating active feedback for rolling iterations.</p>
+            <span class="cs-meta-label" style="margin-top: 4px;">Delivery To ICICI Team</span>
+          </div>
+        </div>
+
+        <div class="cs-callout-card" style="margin-top: 8px;">
+          <h4>Context of Fixed Deposits in CIB</h4>
+          <p>Before just showcasing just the designs let's give you more context on how fixed deposit are actually transacted for corporate business and how banks offer that</p>
+        </div>
+      </section>
+
+      <!-- SECTION 7: USER PERSONAS -->
+      <section class="cs-section" id="personas">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">User Personas</span>
+        <h2 class="cs-section-heading">User Personas</h2>
+        <p class="cs-body-p">
+          There are 3 user personas that are to be specially noted in Corporate Internet Banking
+        </p>
+
+        <div class="cs-strategy-grid">
+          <div class="cs-callout-card">
+            <h4>MAKER</h4>
+            <ul class="cs-list">
+              <li>I am limited to the extent I can tackle the funds of an organisation.</li>
+              <li>I can initiate payments or other non-financial request in an organisation but I cannot approve payment request made by others.</li>
+              <li>As I am the maker of the request, my request has to go through a series of approvals before the funds are deducted from the business account.</li>
+            </ul>
+          </div>
+          <div class="cs-callout-card">
+            <h4>MAKER+CHECKER</h4>
+            <ul class="cs-list">
+              <li>I am NOT limited to the extent I can tackle the funds of an organisation. Though I am the working class of the company and still have to keep check and generate request, I am considered lower in rank than pure checker.</li>
+              <li>I can initiate payments or other non-financial request in an organisation and I can as well approve payment request made by others.</li>
+              <li>As I can be the maker of the request, my request has to go through a series of approvals by other Maker+Checker/Checker before the funds are deducted from the business account.</li>
+            </ul>
+          </div>
+          <div class="cs-callout-card">
+            <h4>PURE CHECKER</h4>
+            <ul class="cs-list">
+              <li>I am NOT limited to the extent I can tackle the funds of an organisation.</li>
+              <li>I don't initiate payments or other non-financial request in an organisation as I am on the upper management level and I can as well approve payment request made by others.</li>
+              <li>I don't initiate any requests. I am not the Maker in any scenario, I am only the Checker.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: CASE SCOPING & EDGE CASES -->
+      <section class="cs-section" id="scoping">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Case Scoping</span>
+        <h2 class="cs-section-heading">Case Scoping</h2>
+        <p class="cs-body-p">
+          These 3 personas are inter-related in the following ways in FD creation ecosystem
+        </p>
+
+        <div class="cs-journey-grid">
+          <div class="cs-journey-box">
+            <h4>CASE 01</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node">Maker+Checker / Checker approves the creation</div>
+              <div class="cs-journey-node is-primary">FD account gets created</div>
             </div>
-            <div class="image-wrapper" style="padding: 0; position: relative; min-height: 380px;">
-                <div id="lottie-cib-hero" style="width: 100%; height: 100%; min-height: 380px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-                    <img src="../../assets/images/CIB/Dashmock.png" alt="CIB Dashboard on Laptop placeholder" class="responsive-img placeholder-bg" style="width: 100%; height: 100%; object-fit: cover; border-left: 1px solid var(--line-color);">
-                </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 02</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node">Maker+Checker / Checker rejects the creation</div>
+              <div class="cs-journey-node">FD account does not gets created</div>
             </div>
-        </section>
-
-        <!-- How this project was divided & Project Overview -->
-        <section class="grid-container">
-            <!-- Left Side: Title -->
-            <div class="border-right px-main py-main flex-col-center" style="justify-content: flex-start;">
-                <div style="width: 100%;">
-                    <span class="label-text">(Introduction)</span>
-                    <h2 class="display-text mb-main">Project<br>Overview</h2>
-                    <!-- Dashboard Image -->
-                    <div style="width: 100%; border: 1px solid var(--line-color); overflow: hidden; border-radius: 4px; background-color: rgba(0,0,0,0.04);">
-                        <img src="../../assets/images/CIB/Dashboardexplain.png" alt="Detailed dashboard breakdown of ICICI Corporate Internet Banking" class="responsive-img" style="width: 100%; display: block; object-fit: contain;">
-                    </div>
-                </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 03</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes a FD account</div>
+              <div class="cs-journey-node">Maker+Checker / Checker approves the closure</div>
+              <div class="cs-journey-node is-primary">FD account gets closed</div>
             </div>
-            
-            <!-- Right Side: Content Blocks -->
-            <div class="px-main py-main">
-                <p class="body-large mb-main">Corporate Internet Banking (CIB) is a specialized online banking platform tailored for businesses, organizations, and institutions (non-individual customers)</p>
-                <p class="body-large mb-main">It enables companies from small enterprises to large corporations to access, manage, and transact on their business accounts securely over the internet, 24/7</p>
-                <p class="body-large mb-main">Supports initiator–approver workflows (one user initiates, another approves payments), audit trails, role-based access, 2-factor authentication, and transaction limits for robust security.</p>
-                
-                <!-- Crisp Difference Section -->
-                <div style="margin-top: 4rem;">
-                    <h3 class="display-text mb-main" style="font-size: 1.5rem;">Difference between Corporate & Retail Internet Banking</h3>
-                    <!-- Removing the border under the heading per user instructions -->
-                    <div class="comparison-grid">
-                        <!-- Corporate Column -->
-                        <div class="corp-col">
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">Corporate Internet Banking</h4>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem; margin-bottom: 1rem;"><span style="color: var(--text-color);">001</span> <span>Commercial firms for business purposes</span></p>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem; margin-bottom: 1rem;"><span style="color: var(--text-color);">002</span> <span>Employees share the same account ID and password</span></p>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem;"><span style="color: var(--text-color);">003</span> <span>Transactions require approval workflows to keep corporate funds in check</span></p>
-                        </div>
-
-                        <!-- Retail Column -->
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">Retail Internet Banking</h4>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem; margin-bottom: 1rem;"><span style="color: var(--text-color);">001</span> <span>Individuals for regular, day-to-day transactions</span></p>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem; margin-bottom: 1rem;"><span style="color: var(--text-color);">002</span> <span>Every customer has a different ID and password</span></p>
-                            <p class="body-standard" style="color: var(--text-muted); display: flex; gap: 1rem;"><span style="color: var(--text-color);">003</span> <span>Does not need any approval as only a single individual tracks their funds</span></p>
-                        </div>
-                    </div>
-                </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 04</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes a FD account</div>
+              <div class="cs-journey-node">Maker+Checker / Checker rejects the closure</div>
+              <div class="cs-journey-node">FD account remains open</div>
             </div>
-        </section>
+          </div>
+        </div>
 
-        <!-- Key Modules & Impact Section -->
-        <section class="section-line-bottom grid-container">
-            <!-- Left Side: Context & Image Placeholder -->
-            <div class="border-right" style="display: flex; flex-direction: column; justify-content: flex-start;">
-                <!-- Abstract image placeholder following brutalist language -->
-                <div style="width: 100%; aspect-ratio: 16/9; background-color: rgba(0,0,0,0.04); border-bottom: 1px solid var(--line-color); margin-bottom: 2rem; display: flex; align-items: center; justify-content: center; position: relative;">
-                    <img src="/assets/images/CIB/cib-overview.png" alt="ICICI Corporate Internet Banking Overview" style="width: 100%; height: 100%; object-fit: cover;">
-                    <!-- Corner accent lines for technical feel -->
-                    <div style="position: absolute; bottom:0; left:0; width: 8px; height: 1px; background: var(--text-muted);"></div>
-                    <div style="position: absolute; bottom:0; left:0; width: 1px; height: 8px; background: var(--text-muted);"></div>
-                </div>
-                
-                <div class="px-main" style="width: 100%; padding-bottom: 4rem;">
-                    <h3 class="display-text mb-sm" style="font-size: 1.3rem; line-height: 1.2;">ICICI Corporate Internet Banking (CIB)</h3>
-                    <p class="body-large mb-sm" style="color: var(--text-color); font-weight: 500;">Designing high-stakes financial workflows for enterprise users</p>
-                    <p class="body-standard" style="color: var(--text-muted);">Improved clarity and decision-making across Fixed Deposit (FD) creation, approval, and closure flows in a complex multi-user banking system.</p>
-                </div>
+        <h3 class="cs-sub-heading" style="margin-top: 16px;">Edge cases in User Personas</h3>
+        <p class="cs-body-p">Sole Proprietor companies only have one user persona</p>
+
+        <div class="cs-journey-grid">
+          <div class="cs-journey-box">
+            <h4>CASE 05</h4>
+            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node is-primary">FD account gets created</div>
             </div>
-
-            <!-- Right Side: Modules Grid -->
-            <div class="px-main py-main" style="padding-top: 0;">
-                <h2 class="display-text mb-sm" style="font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -0.04em;">Key Modules &<br>Impact</h2>
-                <p class="body-large mb-main" style="color: var(--text-muted);">Worked across multiple high-stakes financial workflows within ICICI Corporate Internet Banking (CIB), focusing on improving clarity, efficiency, and business outcomes.</p>
-                
-                <!-- Modules List with brutalist numbering -->
-                <div style="display: grid; grid-template-columns: 1fr; gap: 3rem;">
-                    
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">01</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">Fixed Deposit (FD) Creation  -Maker Flow</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Designed a structured, step-by-step flow to reduce ambiguity and prevent high-value input errors, improving clarity in transaction initiation.</p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">02</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">FD Approval - Maker–Checker / Checker Flow</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Simplified multi-user approval workflows by clearly defining task ownership and status visibility, enabling faster and more confident decision-making.</p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">03</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">FD Closure - Maker Flow</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Redesigned closure journeys to reduce friction and guide users through critical financial decisions with better clarity and control.</p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">04</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">FD Closure Approval - Multi-role Flow</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Improved approval visibility and reduced confusion in closure workflows across different user roles.</p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">05</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">Cross-Sell: Overdraft (OD) against FD</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Introduced a decision layer during FD closure to offer OD as an alternative, enabling banks to retain funds and support revenue growth.</p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                        <span class="body-large" style="color: var(--text-muted); font-family: monospace;">06</span>
-                        <div>
-                            <h4 class="body-large mb-sm" style="color: var(--text-color);">OD Journey (RBI Compliant Design)</h4>
-                            <p class="body-standard" style="color: var(--text-muted);">Iterated 13+ times to design a compliant OD experience aligned with RBI guidelines, balancing regulatory constraints with usability.</p>
-                        </div>
-                    </div>
-                    
-                </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 06</h4>
+            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes FD account</div>
+              <div class="cs-journey-node is-primary">FD account gets closed</div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- Fixed Deposit Context & Role Section -->
-        <section class="section-line-bottom">
-            <!-- Strong Opening Line -->
-            <div class="px-main py-main flex-col-center text-center">
-                <h2 class="display-text mb-sm" style="font-size: clamp(1.8rem, 3.5vw, 2.5rem); text-align: center; max-width: 1200px; margin: 0 auto; line-height: 1.3;">Fixed Deposits are one of the most fundamental yet high-impact financial products in corporate banking making their usability critical to both user success and business outcomes.</h2>
+      <!-- SECTION 9: KEY EXPERIENCE GAPS -->
+      <section class="cs-section" id="experience-gaps">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Audit</span>
+        <h2 class="cs-section-heading">Key Experience Gaps in FD Booking Flow</h2>
+
+        <!-- Gap 01 -->
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag is-after">01 &bull; Why this matters</span>
+          <h4>Low Product Visibility</h4>
+          <p style="margin-bottom: 12px;">Critical financial actions like Fixed Deposit booking were buried within navigation, making discovery difficult for users.</p>
+          <ul class="cs-list" style="margin-bottom: 20px;">
+            <li>Users struggled to locate FD features within the system</li>
+            <li>High-intent users dropped off before even initiating the journey</li>
+            <li>Reduced product discoverability directly impacted adoption</li>
+            <li>Poor visibility of outcomes &rarr; low user confidence</li>
+          </ul>
+          <div class="cs-media-card">
+            <img src="../../assets/images/CIB/Entry%20points_FD.png" alt="Low Product Visibility" loading="lazy" decoding="async" />
+          </div>
+        </div>
+
+        <!-- Gap 02 -->
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag is-after">02 &bull; Key issues</span>
+          <h4>Fragmented Information Hierarchy &amp; lack of upselling</h4>
+          <p style="margin-bottom: 12px;">The interface lacked a clear structure, forcing users to process dense financial inputs without guidance</p>
+          <ul class="cs-list" style="margin-bottom: 20px;">
+            <li>Critical inputs (tenure, interest type) was missing</li>
+            <li>Poor visibility of outcomes &rarr; low user confidence</li>
+            <li>Asking for premature closure facility too early in the form, even before user has decided whether to go forward with the FD opening</li>
+            <li>No way introduced to nudge the user to increase the ticket size of Deposit amount of FD</li>
+            <li>No real-time feedback on returns or maturity value</li>
+            <li>No provision introduced to enter Maturity date instead of just tenure</li>
+          </ul>
+          <div class="cs-media-card">
+            <img src="../../assets/images/CIB/FDscreenshot1.png" alt="Fragmented Information Hierarchy" loading="lazy" decoding="async" />
+          </div>
+        </div>
+
+        <!-- Gap 03 -->
+        <div class="cs-callout-card">
+          <span class="cs-ba-tag is-after">03 &bull; Key issues</span>
+          <h4>Decision Paralysis in a Complex Flow</h4>
+          <p style="margin-bottom: 12px;">Users were required to make financial decisions without sufficient support, leading to hesitation and drop-offs</p>
+          <ul class="cs-list" style="margin-bottom: 20px;">
+            <li>As the dropdown of choosing an account was highly scrollable and without complete information about the account, users got stuck in choosing</li>
+            <li>Heavy reliance on prior financial knowledge or external calculation</li>
+            <li>Lack of guidance on higher interest rates on higher deposit amount or longer tenure gave no encouragement to the user to increase ticket size of FD deposit amount</li>
+          </ul>
+          <div class="cs-media-card">
+            <img src="../../assets/images/CIB/FD%20screenshot3.png" alt="Decision Paralysis" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: IMPACT ON FD ECOSYSTEM -->
+      <section class="cs-section" id="ecosystem-impact">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Impact on FD Ecosystem</span>
+        <h2 class="cs-section-heading">The experience was not just inefficient, it actively discouraged users from completing high-value financial actions.</h2>
+
+        <div class="cs-metrics-section">
+          <div class="cs-metrics-grid" style="flex-wrap: wrap;">
+            <div class="cs-metric-col">
+              <span class="cs-meta-label">(Barrier to Entry)</span>
+              <span class="cs-metric-number">High</span>
+              <p class="cs-insight-desc" style="max-width: 180px;">Users struggled to even discover FD options, limiting initial engagement.</p>
             </div>
-
-            <!-- 3 Columns for compact height -->
-            <div class="grid-3-cols section-line-top">
-                <!-- Column 1: Product Introduction -->
-                <div class="border-right px-main py-main">
-                    <span class="label-text" style="color: var(--text-color);">01 / Product Introduction</span>
-                    <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Understanding Corporate FDs</h3>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">Fixed Deposits (FDs) are a core financial product that allow businesses to invest surplus funds for a fixed tenure in exchange for guaranteed returns.</p>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">In a corporate banking context, FDs are not just savings instruments, they are part of a broader treasury strategy, where enterprises manage liquidity, optimize returns, and balance risk across financial instruments.</p>
-                    <p class="body-standard" style="color: var(--text-muted);">Unlike retail FDs, corporate FDs involve higher transaction values, multi-level approvals, and integration with other financial services such as overdrafts and credit facilities.</p>
-                </div>
-
-                <!-- Column 2: Business Context -->
-                <div class="border-right px-main py-main">
-                    <span class="label-text" style="color: var(--text-color);">02 / Business Context</span>
-                    <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Generating Revenue</h3>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">Fixed Deposits play a critical role in a bank's financial ecosystem. Deposited funds are utilized by banks to lend at higher interest rates, creating a margin between borrowing and lending, making FDs a key contributor to revenue generation.</p>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">In corporate banking, higher deposit values and longer tenures make FDs especially valuable, not only for revenue but also for strengthening long-term customer relationships.</p>
-                    <p class="body-standard" style="color: var(--text-muted);">Additionally, FDs act as a gateway for cross-selling financial products such as loans, overdrafts against deposits, and treasury services further increasing customer lifetime value.</p>
-                </div>
-
-                <!-- Column 3: My Role -->
-                <div class="px-main py-main">
-                    <span class="label-text" style="color: var(--text-color);">03 / My Role</span>
-                    <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Designing the Experience</h3>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">As a UX Designer working on ICICI Corporate Internet Banking (CIB), I was responsible for improving the end-to-end Fixed Deposit booking experience within a complex enterprise environment.</p>
-                    <p class="body-standard mb-sm" style="color: var(--text-muted);">My work involved identifying usability challenges in the existing flow, restructuring the experience to reduce cognitive load, and introducing decision-support mechanisms such as real-time financial feedback and guided inputs.</p>
-                    <p class="body-standard" style="color: var(--text-muted);">I collaborated with cross-functional teams to ensure that the redesigned experience aligned with both user needs and business objectives, particularly around improving discoverability, conversion, and product adoption.</p>
-                </div>
+            <div class="cs-metric-col">
+              <span class="cs-meta-label">(Journey Friction)</span>
+              <span class="cs-metric-number">70%</span>
+              <p class="cs-insight-desc" style="max-width: 180px;">of users bounced off at first step due to poor form structure causing decision paralysis.</p>
             </div>
-        </section>
-
-        <!-- Before & After Comparison -->
-        <section class="section-line-bottom">
-            <!-- Header spanning full width -->
-            <div class="px-main flex-col-center text-center" style="padding-top: 6rem; padding-bottom: 2.5rem; align-items: center;">
-                <h2 class="display-text mb-sm" style="font-size: clamp(2rem, 4vw, 2.8rem); text-align: center;">Transforming Fixed Deposit Booking Experience</h2>
-                <p class="body-large" style="color: var(--text-muted); text-align: center; max-width: 800px;">From a complex, form-heavy workflow to a guided, insight-driven investment experience</p>
+            <div class="cs-metric-col">
+              <span class="cs-meta-label">(Successful Conversion)</span>
+              <span class="cs-metric-number">5%</span>
+              <p class="cs-insight-desc" style="max-width: 180px;">converted due to unclear guidance on maturity proceed and interest rate.</p>
             </div>
-
-            <!-- Two-column Before and After layout -->
-            <div class="grid-container">
-                
-                <!-- Before Section -->
-                <div class="border-right px-main py-main">
-                    <h3 class="display-text text-center mb-sm" style="font-size: 1.8rem;">Before</h3>
-                    <p class="body-standard text-center mb-main" style="color: var(--text-muted); min-height: 3.2rem;">A fragmented, form-heavy interface that required users to manually interpret financial inputs, leading to high cognitive load and decision uncertainty</p>
-                    
-                    <!-- Image Placeholder -->
-                    <div class="image-wrapper" style="height: auto; padding: 0; margin-bottom: 3rem; border: 1px solid var(--line-color); border-radius: 8px; overflow: hidden;">
-                        <!-- Empty src as requested, ready for manual image upload -->
-                        <img src="../../assets/images/CIB/Fd_form.webp" alt="Before - ICICI Legacy UI" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; display: block; background: rgba(0,0,0,0.04);">
-                    </div>
-                    
-                    <h4 class="body-large" style="font-weight: 500; font-style: italic; margin-bottom: 1.5rem;">Key issues</h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Overloaded form with multiple fields and unclear hierarchy</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">No real-time feedback on returns or maturity value</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Critical inputs (tenure, interest type) lacked guidance</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Decision-making required external calculation or prior knowledge</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Poor visibility of outcomes → low user confidence</span></li>
-                    </ul>
-                </div>
-
-                <!-- After Section -->
-                <div class="px-main py-main">
-                    <h3 class="display-text text-center mb-sm" style="font-size: 1.8rem;">After</h3>
-                    <p class="body-standard text-center mb-main" style="color: var(--text-muted); min-height: 3.2rem;">A guided, user-centric flow that simplifies decision-making through contextual insights and real-time financial feedback</p>
-                    
-                    <!-- Image Placeholder -->
-                    <div class="image-wrapper" style="height: auto; padding: 0; margin-bottom: 3rem; border: 1px solid var(--line-color); border-radius: 8px; overflow: hidden;">
-                        <!-- Empty src as requested, ready for manual image upload -->
-                        <img src="../../assets/images/CIB/FixedDepo.png" alt="After - Contextual popup UI" style="width: 100%; height: auto; max-height: 480px; object-fit: contain; display: block; background: rgba(0,0,0,0.04);">
-                    </div>
-                    
-                    <h4 class="body-large" style="font-weight: 500; font-style: italic; margin-bottom: 1.5rem;">Key improvements</h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Structured layout with clear grouping and progressive input flow</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Real-time maturity value and interest breakdown displayed upfront</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Recommended tenure options to support faster decisions</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Integrated financial feedback → no need for external calculation</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Improved clarity and trust through transparent outcomes</span></li>
-                    </ul>
-                </div>
-
+            <div class="cs-metric-col">
+              <span class="cs-meta-label">(Ticket Size)</span>
+              <span class="cs-metric-number">Low</span>
+              <p class="cs-insight-desc" style="max-width: 180px;">amounts defaulted to because there was no upfront upselling techniques incorporated.</p>
             </div>
-        </section>
+          </div>
+        </div>
 
-
-        <!-- Driving Cross-Sell Section -->
-        <section class="section-line-bottom" style="display: flex; flex-direction: column;">
-            
-            <!-- Master Header -->
-            <div class="px-main py-main flex-col-center text-center" style="align-items: center;">
-                <h2 class="display-text" style="font-size: clamp(3rem, 5.5vw, 4.5rem); text-align: center;">Driving Cross-Sell Through Contextual Decision Moments</h2>
-            </div>
-
-            <!-- Content Row 1: Context -->
-            <div class="grid-container">
-                <div class="border-right px-main py-main" style="padding-top: 0;">
-                    <p class="body-standard mb-main" style="color: var(--text-muted); font-size: 1rem;">Earlier, access to Overdraft (OD) against Fixed Deposit was buried within navigation under credit options, making it highly dependent on prior user awareness.</p>
-                    <p class="body-standard mb-sm" style="color: var(--text-color); font-size: 1rem;">This created two key limitations:</p>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1rem; margin-bottom: 1.5rem;">
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted);">•</span> <span style="color: var(--text-muted);">Only users already aware of OD could discover it</span></li>
-                        <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted);">•</span> <span style="color: var(--text-muted);">Users closing FDs were not prompted to consider OD as an alternative liquidity option</span></li>
-                    </ul>
-                </div>
-                <div class="px-main py-main image-wrapper" style="padding: 0;">
-                    <div style="width: 100%; background-color: rgba(0,0,0,0.02); display: flex; align-items: center; justify-content: center; overflow: hidden;">
-                        <!-- PASTE YOUR IMAGE PATH IN THE src="" BELOW -->
-                        <img src="../../assets/images/CIB/ODagainstFD2.webp" alt="" style="width: 100%; height: auto; object-fit: cover; display: block;">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Problem & Solution Section (Intersecting Circles Design) -->
-            <div class="px-main py-main grid-container" style="background: linear-gradient(135deg, rgba(235, 244, 255, 0.6) 0%, rgba(255, 240, 245, 0.4) 50%, transparent 100%); position: relative; overflow: hidden; align-items: flex-start; gap: 4rem;">
-                
-                <!-- Left Side: Title & Overlapping Circles -->
-                <div style="position: relative;">
-                    
-                    <!-- Mega Title -->
-                    <h2 class="display-text" style="font-size: clamp(2.5rem, 4.5vw, 3.8rem); line-height: 1.1; letter-spacing: -0.04em; margin-bottom: 4rem;">Problem &<br>Solution</h2>
-                    
-                    <!-- Circles Container -->
-                    <div class="spheres-container">
-                        
-                        <!-- Dark Circle: Problem -->
-                        <div class="sphere-problem">
-                            <h3 class="display-text mb-sm" style="font-size: 1.8rem; color: #fff; font-weight: 500;">Problem</h3>
-                            <p class="body-standard" style="color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.5;">OD against FD, despite being a high-value credit product, suffered from low discoverability and was disconnected from key user decision moments.</p>
-                        </div>
-                        
-                        <!-- Light Glass Circle: Solution -->
-                        <div class="sphere-solution">
-                            <h3 class="display-text mb-sm" style="font-size: 2rem; color: #000; font-weight: 500;">Solution</h3>
-                            <p class="body-standard" style="color: #333; font-size: 0.95rem; line-height: 1.5;">Instead of treating OD as a separate feature, it was repositioned as a decision-support option integrated directly within the FD closure flow.</p>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- Right Side: Text & Image Space -->
-                <div style="display: flex; flex-direction: column; justify-content: flex-start; height: 100%; padding-top: 1rem;">
-                    
-                    <div style="margin-bottom: 3rem;">
-                        <p class="body-standard mb-sm" style="font-weight: 600; color: var(--text-color); font-size: 1.05rem;">Design Approach</p>
-                        <p class="body-standard" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">By fundamentally altering when the Overdraft option is presented, we leveraged the context of the FD closure to re-route intent, capturing users right when they are making significant liquidity transitions.</p>
-                    </div>
-
-                    <!-- Ample Image Space -->
-                    <div style="width: 100%; background-color: rgba(255,255,255,0.5); border: 1px dashed var(--line-color); border-radius: 8px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
-                        <!-- PASTE YOUR IMAGE PATH IN THE src="" BELOW -->
-                        <img src="../../assets/images/CIB/CloseFD.webp" alt="" style="width: 100%; height: auto; object-fit: cover; display: block;">
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Key Interventions (Process Style Grid) -->
-            <div class="grid-container">
-                <!-- Left Side: Mockup Image Placeholder -->
-                <div class="px-main py-main image-wrapper" style="padding: 0;">
-                    <div style="width: 100%; background-color: rgba(0,0,0,0.02); display: flex; align-items: center; justify-content: center; overflow: hidden; height: 100%; min-height: 400px; position: relative;">
-                        <!-- PASTE YOUR MOCKUP IMAGE PATH IN THE src="" BELOW -->
-                        <img src="../../assets/images/CIB/CloseFD_mockup.webp" alt="" style="width: 100%; height: auto; object-fit: cover; display: block; position: relative; z-index: 1;">
-                        <span style="color: var(--text-muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; pointer-events: none; position: absolute; z-index: 0;">Mockup Image Placeholder</span>
-                    </div>
-                </div>
-
-                <!-- Right Side: Title & 3-Column Grid -->
-                <div class="px-main py-main flex-col-center" style="align-items: flex-start; justify-content: center;">
-                    <div style="width: 100%;">
-                        <h2 class="display-text mb-main" style="font-size: clamp(2rem, 3.5vw, 3rem);">Key Interventions</h2>
-                        
-                        <div class="grid-3-cols" style="gap: 2rem; width: 100%;">
-                            <!-- Intervention 1 -->
-                            <div style="padding-top: 1.5rem;">
-                                <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">01</span>
-                                <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Loss <br>visibility</h3>
-                                <p class="body-standard" style="color: var(--text-muted);">Clearly highlighted the financial loss incurred on premature FD closure.</p>
-                            </div>
-                            <!-- Intervention 2 -->
-                            <div style="padding-top: 1.5rem;">
-                                <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">02</span>
-                                <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Alternative <br>recommendation</h3>
-                                <p class="body-standard" style="color: var(--text-muted);">Introduced OD against FD as a viable option to access liquidity without breaking the deposit.</p>
-                            </div>
-                            <!-- Intervention 3 -->
-                            <div style="padding-top: 1.5rem;">
-                                <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">03</span>
-                                <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Real-time <br>comparison</h3>
-                                <p class="body-standard" style="color: var(--text-muted);">Enabled users to compare outcomes between closing FD vs taking OD.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Insight, Impact -->
-            <div class="px-main py-main flex-col-center" style="align-items: stretch;">
-
-                <!-- Eyecatching Behavioral Insight Card -->
-                <style>
-                @keyframes rotateInsight {
-                    from { transform: rotate(0deg); }
-                    to { transform: rotate(360deg); }
-                }
-                @keyframes pulseInsight {
-                    0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(74, 222, 128, 0.2); }
-                    50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(74, 222, 128, 0.6); }
-                }
-                </style>
-                <div style="width: 100%; margin: 2rem 0 5rem 0;">
-                    <div class="insight-card" style="background-color: #ffffff; border-radius: 24px; padding: clamp(2rem, 5vw, 4rem); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4rem; overflow: hidden; position: relative; border: 1px solid var(--line-color); box-shadow: 0 20px 60px rgba(0,0,0,0.04);">
-
-                        <!-- Left: Text content -->
-                        <div class="insight-text" style="flex: 1 1 400px; position: relative; z-index: 2;">
-                            <span class="body-large mb-sm" style="display: inline-block; color: #4ade80; font-weight: 600; font-family: monospace; letter-spacing: 0.1em; text-transform: uppercase;">Core Selling Point</span>
-                            <h3 class="display-text mb-main" style="font-size: clamp(2.5rem, 4vw, 3.5rem); color: var(--text-color);">Behavioral Insight</h3>
-                            <p class="body-standard" style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8;">
-                                Leveraged <strong style="color: var(--text-color); font-weight: 600;">loss aversion</strong> by making potential financial loss explicit, encouraging users to reconsider their decision and evaluate a more optimal alternative. People intrinsically resist 'breaking' an asset due to the mental accounting of loss, but are extremely receptive to leveraging it as 'collateral' framing it seamlessly as a smart financial maneuver.
-                            </p>
-                        </div>
-                        
-                        <!-- Right: Animated Radial Element -->
-                        <div style="position: relative; width: 280px; height: 280px; display: flex; align-items: center; justify-content: center; z-index: 2; flex-shrink: 0;">
-                            
-                            <!-- Rotating Segments SVG -->
-                            <svg viewBox="0 0 100 100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; animation: rotateInsight 25s linear infinite;">
-                                <!-- Grey inactive segments -->
-                                <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="8" stroke-linecap="round" stroke-dasharray="55 15.68" stroke-dashoffset="0"></circle>
-                                <!-- Green active segment overriding the first grey one -->
-                                <circle cx="50" cy="50" r="45" fill="none" stroke="#4ade80" stroke-width="8" stroke-linecap="round" stroke-dasharray="55 227.74" stroke-dashoffset="0" style="filter: drop-shadow(0 0 8px rgba(74, 222, 128, 0.4));"></circle>
-                            </svg>
-
-                            <!-- Inner dashed ring reverse rotation -->
-                            <svg viewBox="0 0 100 100" style="position: absolute; width: 70%; height: 70%; top: 15%; left: 15%; animation: rotateInsight 15s linear reverse infinite;">
-                                <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="2" stroke-dasharray="4 6"></circle>
-                            </svg>
-
-                            <!-- Central Glowing Lightbulb Icon -->
-                            <div style="width: 80px; height: 80px; background: #ffffff; border: 2px solid #4ade80; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 30px rgba(74, 222, 128, 0.2); animation: pulseInsight 3s ease-in-out infinite;">
-                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.9 1.3 1.5 1.5 2.5"></path>
-                                    <path d="M9 18h6"></path>
-                                    <path d="M10 22h4"></path>
-                                </svg>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- Impact -->
-                <div style="margin-top: 2rem; padding-top: 4rem; padding-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 4rem; align-items: flex-start; width: 100%;">
-                    
-                    <!-- Left: Title -->
-                    <div style="flex: 1 1 312px;">
-                        <span class="body-large mb-sm" style="display: inline-block; color: var(--text-muted); font-family: monospace; letter-spacing: 0.1em; text-transform: uppercase;">Results Delivered</span>
-                        <h3 class="display-text" style="font-size: clamp(3rem, 5vw, 4rem);">Impact</h3>
-                    </div>
-
-                    <!-- Right: Premium List -->
-                    <div style="flex: 2 1 600px;">
-                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.5rem; padding: 0; margin: 0;">
-                            <!-- Item 1 -->
-                            <li style="display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(0,0,0,0.05);">
-                                <div style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: rgba(74, 222, 128, 0.1); display: flex; align-items: center; justify-content: center; color: #4ade80; margin-top: 0.2rem;">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                </div>
-                                <span class="body-standard" style="font-size: 1.1rem; line-height: 1.6; color: var(--text-color);">Improved discoverability of OD against FD at a critical decision point.</span>
-                            </li>
-                            <!-- Item 2 -->
-                            <li style="display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(0,0,0,0.05);">
-                                <div style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: rgba(74, 222, 128, 0.1); display: flex; align-items: center; justify-content: center; color: #4ade80; margin-top: 0.2rem;">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                </div>
-                                <span class="body-standard" style="font-size: 1.1rem; line-height: 1.6; color: var(--text-color);">Enabled users to make financially informed decisions in real time.</span>
-                            </li>
-                            <!-- Item 3 -->
-                            <li style="display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(0,0,0,0.05);">
-                                <div style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: rgba(74, 222, 128, 0.1); display: flex; align-items: center; justify-content: center; color: #4ade80; margin-top: 0.2rem;">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                </div>
-                                <span class="body-standard" style="font-size: 1.1rem; line-height: 1.6; color: var(--text-color);">Increased likelihood of cross-sell by aligning product exposure with user intent.</span>
-                            </li>
-                            <!-- Item 4 -->
-                            <li style="display: flex; gap: 1.5rem; align-items: flex-start;">
-                                <div style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: rgba(74, 222, 128, 0.1); display: flex; align-items: center; justify-content: center; color: #4ade80; margin-top: 0.2rem;">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                </div>
-                                <span class="body-standard" style="font-size: 1.1rem; line-height: 1.6; color: var(--text-color);">Reduced premature FD closures by natively offering a better alternative.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- 01 Process (Horizontal Stepper) -->
-        <section class="section-line-bottom grid-container" style="background-color: var(--bg-color); position: relative; z-index: 10;">
-            <!-- Left Section: Title -->
-            <div class="border-right px-main py-main flex-col-center" style="justify-content: flex-start;">
-                <div style="width: 100%;">
-                    <span class="label-text">(01)</span>
-                    <h2 class="display-text mb-sm">Process</h2>
-                    <p class="body-large" style="color: var(--text-muted); max-width: 400px;">A structured, stepped approach to bring clarity to the Corporate Internet Banking ecosystem.</p>
-                </div>
-            </div>
-            
-            <!-- Right Section: Horizontal Stepper -->
-            <div class="px-main py-main flex-col-center" style="justify-content: center;">
-                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; width: 100%;">
-                    
-                    <!-- Step 1 -->
-                    <div style="border-top: 1px solid var(--text-color); padding-top: 1.5rem;">
-                        <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">01</span>
-                        <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Discovery</h3>
-                        <p class="body-standard mb-main" style="color: var(--text-muted);">We begin by uncovering the core business needs, conducting thorough user research, and establishing a robust design system to define the visual blueprint.</p>
-                        <p style="font-size: 0.70rem; letter-spacing: 0.05em; color: var(--text-muted); text-transform: uppercase;">Research - Branding - Design System</p>
-                    </div>
-                    
-                    <!-- Step 2 -->
-                    <div style="border-top: 1px solid var(--text-color); padding-top: 1.5rem;">
-                        <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">02</span>
-                        <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Design</h3>
-                        <p class="body-standard mb-main" style="color: var(--text-muted);">Translating findings into tangible interfaces. We formulate user journeys, architect the information structure, and craft high-fidelity website designs.</p>
-                        <p style="font-size: 0.70rem; letter-spacing: 0.05em; color: var(--text-muted); text-transform: uppercase;">User Experience - UI / IA</p>
-                    </div>
-                    
-                    <!-- Step 3 -->
-                    <div style="border-top: 1px solid var(--text-color); padding-top: 1.5rem;">
-                        <span class="body-large mb-sm" style="display: block; color: var(--text-color); font-family: monospace;">03</span>
-                        <h3 class="display-text mb-sm" style="font-size: 1.5rem;">Delivery</h3>
-                        <p class="body-standard mb-main" style="color: var(--text-muted);">Finalizing the solution and handing it over to the development team, while incorporating active feedback for rolling iterations.</p>
-                        <p style="font-size: 0.70rem; letter-spacing: 0.05em; color: var(--text-muted); text-transform: uppercase;">Delivery To ICICI Team</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Context of Fixed Deposits -->
-        <section class="section-line-bottom grid-container">
-            <div class="border-right px-main py-main flex-col-center">
-                <div style="width: 100%;">
-                    <h2 class="display-text mb-main" style="max-width: 800px;">Context of Fixed Deposits in CIB</h2>
-                    <p class="body-large" style="max-width: 600px;">Before just showcasing just the designs let's give you more context on how fixed deposit are actually transacted for corporate business and how banks offer that</p>
-                </div>
-            </div>
-            <div class="px-main py-main flex-col-center" style="align-items: center; justify-content: center;">
-                <!-- Recreating the blue circle with arrow using CSS/SVG -->
-                <div style="width: 120px; height: 120px; border: 1px solid var(--text-color); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: var(--text-color);">
-                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <polyline points="15 18 6 18 6 9"></polyline>
-                    </svg>
-                </div>
-            </div>
-        </section>
-
-
-
-
-
-        <!-- 02 User Personas Intro -->
-        <section class="section-line-bottom">
-            <div class="px-main py-main flex-col-center">
-                <div style="width: 100%;">
-                    <h2 class="display-text" style="font-size: clamp(4rem, 6vw, 5.5rem); margin-bottom: 1.5rem;">User Personas</h2>
-                    <p class="body-large" style="max-width: 600px; color: var(--text-muted);">
-                        There are 3 user personas that are to be specially noted in Corporate Internet Banking
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 02 User Personas Cards -->
-        <section class="section-line-bottom grid-3-cols">
-            <!-- Persona 1 -->
-            <div class="border-right px-main py-main">
-                <h3 class="display-text mb-sm" style="font-size: 2rem;">MAKER</h3>
-                <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem;">
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I am limited to the extent I can tackle the funds of an organisation.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I can initiate payments or other non-financial request in an organisation but I cannot approve payment request made by others.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>As I am the maker of the request, my request has to go through a series of approvals before the funds are deducted from the business account.</span></li>
-                </ul>
-            </div>
-            
-            <!-- Persona 2 -->
-            <div class="border-right px-main py-main">
-                <h3 class="display-text mb-sm" style="font-size: 2rem;">MAKER+<br>CHECKER</h3>
-                <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem;">
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I am NOT limited to the extent I can tackle the funds of an organisation. Though I am the working class of the company and still have to keep check and generate request, I am considered lower in rank than pure checker.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I can initiate payments or other non-financial request in an organisation and I can as well approve payment request made by others.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>As I can be the maker of the request, my request has to go through a series of approvals by other Maker+Checker/Checker before the funds are deducted from the business account.</span></li>
-                </ul>
-            </div>
-
-            <!-- Persona 3 -->
-            <div class="px-main py-main">
-                <h3 class="display-text mb-sm" style="font-size: 2rem;">PURE<br>CHECKER</h3>
-                <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem;">
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I am NOT limited to the extent I can tackle the funds of an organisation.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I don't initiate payments or other non-financial request in an organisation as I am on the upper management level and I can as well approve payment request made by others.</span></li>
-                    <li class="body-standard" style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-color); font-weight: bold;">+</span> <span>I don't initiate any requests. I am not the Maker in any scenario, I am only the Checker.</span></li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Inter-relation flows -->
-        <section class="section-line-bottom">
-            <div class="px-main py-main flex-col-center">
-                <div style="width: 100%;">
-                    <h2 class="display-text" style="font-size: clamp(4rem, 6vw, 5.5rem); margin-bottom: 1.5rem;">Case Scoping</h2>
-                    <p class="body-large" style="max-width: 900px; font-size: 1.25rem; color: var(--text-muted);">
-                        These 3 personas are inter-related in the following ways in FD creation ecosystem
-                    </p>
-                </div>
-            </div>
-            
-            <div style="display: flex; flex-direction: column;">
-                
-                <!-- Case 1 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 01</span>
-                    </div>
-                    <div class="px-main py-sm case-flow-container">
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker initiates FD creation</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker+Checker / Checker approves the creation</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="background-color: var(--text-color); color: var(--bg-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem; font-weight: 500;">FD account gets created</div>
-                    </div>
-                </div>
-
-                <!-- Case 2 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 02</span>
-                    </div>
-                    <div class="px-main py-sm case-flow-container">
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker initiates FD creation</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker+Checker / Checker rejects the creation</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px dashed var(--line-color); color: var(--text-muted); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">FD account does not gets created</div>
-                    </div>
-                </div>
-
-                <!-- Case 3 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 03</span>
-                    </div>
-                    <div class="px-main py-sm case-flow-container">
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker closes a FD account</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker+Checker / Checker approves the closure</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="background-color: var(--text-color); color: var(--bg-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem; font-weight: 500;">FD account gets closed</div>
-                    </div>
-                </div>
-
-                <!-- Case 4 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 04</span>
-                    </div>
-                    <div class="px-main py-sm case-flow-container">
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker closes a FD account</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker+Checker / Checker rejects the closure</div>
-                        <div class="flow-arrow">→</div>
-                        <div style="border: 1px dashed var(--line-color); color: var(--text-muted); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">FD account remains open</div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Edge cases in User Personas -->
-        <section class="section-line-bottom">
-            <div class="px-main py-main flex-col-center">
-                <div style="width: 100%;">
-                    <h2 class="display-text" style="font-size: clamp(4rem, 6vw, 5.5rem); margin-bottom: 1.5rem;">Edge cases in User Personas</h2>
-                    <p class="body-large" style="max-width: 600px; color: var(--text-muted);">
-                        Sole Proprietor companies only have one user persona
-                    </p>
-                </div>
-            </div>
-            
-            <div style="display: flex; flex-direction: column;">
-                <!-- Case 5 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 05</span>
-                    </div>
-                    <div class="px-main py-sm flex-col-center" style="gap: 1.5rem; align-items: flex-start;">
-                        <p class="body-standard" style="color: var(--text-muted); margin: 0;">In case the Maker is a sole proprietor of the company (No approval process)</p>
-                        <div class="case-flow-container">
-                            <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker initiates FD creation</div>
-                            <div class="flow-arrow">→</div>
-                            <div style="background-color: var(--text-color); color: var(--bg-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem; font-weight: 500;">FD account gets created</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 6 -->
-                <div class="section-line-top" style="display: grid; grid-template-columns: 15% 85%; align-items: stretch;">
-                    <div class="border-right px-main py-sm flex-col-center" style="justify-content: center;">
-                        <span class="label-text" style="margin: 0; color: var(--text-color);">CASE 06</span>
-                    </div>
-                    <div class="px-main py-sm flex-col-center" style="gap: 1.5rem; align-items: flex-start;">
-                        <p class="body-standard" style="color: var(--text-muted); margin: 0;">In case the Maker is a sole proprietor of the company (No approval process)</p>
-                        <div class="case-flow-container">
-                            <div style="border: 1px solid var(--line-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem;">Maker closes FD account</div>
-                            <div class="flow-arrow">→</div>
-                            <div style="background-color: var(--text-color); color: var(--bg-color); padding: 0.75rem 1.5rem; border-radius: 100px; font-size: 0.9rem; font-weight: 500;">FD account gets closed</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Intro Heading for Key Experience Gaps (Dark Theme) -->
-        <section class="px-main py-main flex-col-center">
-            <div style="width: 100%; text-align: center;">
-                <h2 class="display-text" style="font-size: clamp(3rem, 5vw, 4.5rem);">Key Experience Gaps in FD Booking Flow</h2>
-            </div>
-        </section>
-
-        <!-- White Theme List Section -->
-        <section style="background-color: var(--bg-color); color: #0d0d0d; --line-color: rgba(0,0,0,1); --text-muted: #555;">
-            
-            <!-- Item 01 -->
-            <div class="px-main py-main" style="border-bottom: 1px solid var(--line-color);">
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem;">
-                    <h3 style="font-size: clamp(3rem, 6vw, 5.5rem); line-height: 0.95; letter-spacing: -0.04em; font-weight: 500; max-width: 80%;">Low Product Visibility</h3>
-                    <span style="font-size: clamp(5rem, 10vw, 8rem); line-height: 0.8; font-weight: 500; color: rgba(0,0,0,0.15);">01</span>
-                </div>
-                <div style="width: 100%; height: 1px; background-color: #0d0d0d; margin-bottom: 3rem;"></div>
-                
-                <div class="experience-gap-grid">
-                    <div>
-                        <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">Why this matters</p>
-                    </div>
-                    <div>
-                        <p style="margin-bottom: 1.5rem; font-weight: 500; font-size: 1.1rem; line-height: 1.5;">Critical financial actions like Fixed Deposit booking were buried within navigation, making discovery difficult for users.</p>
-                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Users struggled to locate FD features within the system</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">High-intent users dropped off before even initiating the journey</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Reduced product discoverability directly impacted adoption</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Poor visibility of outcomes -> low user confidence</span></li>
-                        </ul>
-                    </div>
-                    <div style="display: flex; align-items: flex-end; justify-content: flex-end;">
-                         <div style="width: 100%; aspect-ratio: 16/10; background-color: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.1); overflow: hidden; display: flex;">
-                             <!-- Paste your image path in the src="" below -->
-                             <img src="../../assets/images/CIB/Entry points_FD.png" alt="Low Product Visibility" style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 02 -->
-            <div class="px-main py-main" style="border-bottom: 1px solid var(--line-color);">
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem;">
-                    <h3 style="font-size: clamp(3rem, 6vw, 5.5rem); line-height: 0.95; letter-spacing: -0.04em; font-weight: 500; max-width: 80%;">Fragmented Information Hierarchy & lack of upselling</h3>
-                    <span style="font-size: clamp(5rem, 10vw, 8rem); line-height: 0.8; font-weight: 500; color: rgba(0,0,0,0.15);">02</span>
-                </div>
-                <div style="width: 100%; height: 1px; background-color: #0d0d0d; margin-bottom: 3rem;"></div>
-                
-                <div class="experience-gap-grid">
-                    <div>
-                        <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">Key issues</p>
-                    </div>
-                    <div>
-                        <p style="margin-bottom: 1.5rem; font-weight: 500; font-size: 1.1rem; line-height: 1.5;">The interface lacked a clear structure, forcing users to process dense financial inputs without guidance</p>
-                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Critical inputs (tenure, interest type) was missing</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Poor visibility of outcomes -> low user confidence</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Asking for premature closure facility too early in the form, even before user has decided whether to go forward with the FD opening</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">No way introduced to nudge the user to increase the ticket size of Deposit amount of FD</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">No real-time feedback on returns or maturity value</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">No provision introduced to enter Maturity date instead of just tenure</span></li>
-                        </ul>
-                    </div>
-                    <div style="display: flex; align-items: flex-end; justify-content: flex-end;">
-                         <div style="width: 100%; aspect-ratio: 16/10; background-color: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.1); overflow: hidden; display: flex;">
-                             <!-- Paste your image path in the src="" below -->
-                             <img src="../../assets/images/CIB/FDscreenshot1.png" alt="Fragmented Information Hierarchy" style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 03 -->
-            <div class="px-main py-main" style="border-bottom: 1px solid var(--line-color);">
-                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem;">
-                    <h3 style="font-size: clamp(3rem, 6vw, 5.5rem); line-height: 0.95; letter-spacing: -0.04em; font-weight: 500; max-width: 80%;">Decision Paralysis in a Complex Flow</h3>
-                    <span style="font-size: clamp(5rem, 10vw, 8rem); line-height: 0.8; font-weight: 500; color: rgba(0,0,0,0.15);">03</span>
-                </div>
-                <div style="width: 100%; height: 1px; background-color: #0d0d0d; margin-bottom: 3rem;"></div>
-                
-                <div class="experience-gap-grid">
-                    <div>
-                        <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">Key issues</p>
-                    </div>
-                    <div>
-                        <p style="margin-bottom: 1.5rem; font-weight: 500; font-size: 1.1rem; line-height: 1.5;">Users were required to make financial decisions without sufficient support, leading to hesitation and drop-offs</p>
-                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">As the dropdown of choosing an account was highly scrollable and without complete information about the account, users got stuck in choosing</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Heavy reliance on prior financial knowledge or external calculation</span></li>
-                            <li style="display: flex; gap: 1rem; align-items: flex-start;"><span style="color: var(--text-muted); font-weight: bold;">-</span> <span style="color: var(--text-muted);">Lack of guidance on higher interest rates on higher deposit amount or longer tenure gave no encouragement to the user to increase ticket size of FD deposit amount</span></li>
-                        </ul>
-                    </div>
-                    <div style="display: flex; align-items: flex-end; justify-content: flex-end;">
-                         <div style="width: 100%; aspect-ratio: 16/10; background-color: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.1); overflow: hidden; display: flex;">
-                             <!-- Paste your image path in the src="" below -->
-                             <img src="../../assets/images/CIB/FD screenshot3.png" alt="Decision Paralysis" style="width: 100%; height: 100%; object-fit: cover;">
-                         </div>
-                    </div>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- Impact on FD Ecosystem (Minimalistic Light Theme) -->
-        <section class="section-line-bottom px-main py-main" style="background-color: #e8e8e8; color: #111;">
-            <div style="margin-bottom: 8rem; max-width: 1400px;">
-                <h2 style="font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 400; line-height: 1.2; letter-spacing: -0.03em;">
-                    <span style="display: block; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; color: #555;">Impact on FD Ecosystem</span>
-                    The experience was not just inefficient, it actively discouraged users from completing high-value financial actions.
-                </h2>
-            </div>
-            
-            <div class="impact-grid" style="align-items: flex-start;">
-                <!-- Metric 1 -->
-                <div>
-                    <p style="font-size: 0.9rem; color: #555; margin-bottom: 0.5rem;">(Barrier to Entry)</p>
-                    <h3 style="font-size: clamp(4rem, 8vw, 7rem); font-weight: 400; line-height: 0.9; letter-spacing: -0.05em; margin-bottom: 1rem;">High</h3>
-                    <p style="font-size: 0.95rem; color: #555; max-width: 90%; line-height: 1.5;">Users struggled to even discover FD options, limiting initial engagement.</p>
-                </div>
-                <!-- Metric 2 -->
-                <div>
-                    <p style="font-size: 0.9rem; color: #555; margin-bottom: 0.5rem;">(Journey Friction)</p>
-                    <h3 style="font-size: clamp(4rem, 8vw, 7rem); font-weight: 400; line-height: 0.9; letter-spacing: -0.05em; margin-bottom: 1rem;">70%</h3>
-                    <p style="font-size: 0.95rem; color: #555; max-width: 90%; line-height: 1.5;">of users bounced off at first step due to poor form structure causing decision paralysis.</p>
-                </div>
-                <!-- Metric 3 -->
-                <div>
-                    <p style="font-size: 0.9rem; color: #555; margin-bottom: 0.5rem;">(Successful Conversion)</p>
-                    <h3 style="font-size: clamp(4rem, 8vw, 7rem); font-weight: 400; line-height: 0.9; letter-spacing: -0.05em; margin-bottom: 1rem;">5%</h3>
-                    <p style="font-size: 0.95rem; color: #555; max-width: 90%; line-height: 1.5;">converted due to unclear guidance on maturity proceed and interest rate.</p>
-                </div>
-                <!-- Metric 4 -->
-                <div>
-                    <p style="font-size: 0.9rem; color: #555; margin-bottom: 0.5rem;">(Ticket Size)</p>
-                    <h3 style="font-size: clamp(4rem, 8vw, 7rem); font-weight: 400; line-height: 0.9; letter-spacing: -0.05em; margin-bottom: 1rem;">Low</h3>
-                    <p style="font-size: 0.95rem; color: #555; max-width: 90%; line-height: 1.5;">amounts defaulted to because there was no upfront upselling techniques incorporated.</p>
-                </div>
-            </div>
-        </section>
+        <!-- Bottom Navigation: Next Case Study -->
+        <nav class="cs-footer-nav" aria-label="Next Case Study">
+          <a href="../../index.html#projects" class="cs-footer-link">
+            <span class="cs-footer-sub">← Back</span>
+            <span class="cs-footer-title">All Selected Projects</span>
+          </a>
+          <a href="../document-studio/index.html" class="cs-footer-link" style="text-align: right;">
+            <span class="cs-footer-sub">Next Case Study →</span>
+            <span class="cs-footer-title">Document Studio</span>
+          </a>
+        </nav>
+      </section>
 
     </main>
+  </div>
 
-    <!-- Contact Modal -->
-    <div class="contact-modal-overlay" id="contactModal" aria-hidden="true" role="dialog" aria-labelledby="contactModalTitle">
-      <div class="contact-modal-card glass-panel">
-        <button class="contact-modal-close" id="contactModalClose" aria-label="Close contact modal">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-
-        <div class="contact-modal-header">
-          <span class="contact-badge">Get in touch</span>
-          <h2 id="contactModalTitle">Let’s connect</h2>
-          <p>Feel free to reach out for opportunities, design discussions, or just to say hi.</p>
-        </div>
-
-        <div class="contact-items">
-          <!-- Email Card -->
-          <div class="contact-card-item">
-            <div class="contact-icon-wrapper">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </div>
-            <div class="contact-info">
-              <span class="contact-label">Email</span>
-              <a href="mailto:amritamallick00@gmail.com" class="contact-value" id="contactEmail">amritamallick00@gmail.com</a>
-            </div>
-            <div class="contact-actions-group">
-              <button type="button" class="contact-btn contact-copy-btn" data-copy="amritamallick00@gmail.com" aria-label="Copy email address">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span class="copy-text">Copy</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Phone Card -->
-          <div class="contact-card-item">
-            <div class="contact-icon-wrapper">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-              </svg>
-            </div>
-            <div class="contact-info">
-              <span class="contact-label">Phone</span>
-              <a href="tel:+919027925818" class="contact-value" id="contactPhone">+91 9027925818</a>
-            </div>
-            <div class="contact-actions-group">
-              <a href="tel:+919027925818" class="contact-btn" aria-label="Call phone number">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-                <span>Call</span>
-              </a>
-              <button type="button" class="contact-btn contact-copy-btn" data-copy="+919027925818" aria-label="Copy phone number">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span class="copy-text">Copy</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- LinkedIn Card -->
-          <div class="contact-card-item">
-            <div class="contact-icon-wrapper linkedin">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.07v8.37h2.78Z"/>
-              </svg>
-            </div>
-            <div class="contact-info">
-              <span class="contact-label">LinkedIn</span>
-              <a href="https://www.linkedin.com/in/theamritamallick/" target="_blank" rel="noopener noreferrer" class="contact-value">theamritamallick</a>
-            </div>
-            <div class="contact-actions-group">
-              <a href="https://www.linkedin.com/in/theamritamallick/" target="_blank" rel="noopener noreferrer" class="contact-btn" aria-label="Open LinkedIn profile">
-                <span>Connect</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Lottie Web Animation Player -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
-    <script src="../../script.js"></script>
+  <!-- Lottie Web Animation Player -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <script src="../editorial-case-study.js"></script>
+  <script src="../../script.js"></script>
 </body>
 </html>
