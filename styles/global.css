@@ -993,3 +993,48 @@ main {
     justify-content: center;
   }
 }
+
+/* =========================================
+   STUDIO DARK THEME ([data-theme="dark"])
+   ========================================= */
+[data-theme="dark"] {
+  --bg-color: #090a0f;
+  --orb-color-1: rgba(30, 41, 59, 0.4);
+  --orb-color-2: rgba(15, 23, 42, 0.4);
+  --glass-bg: rgba(15, 23, 42, 0.7);
+  --glass-bg-hover: rgba(30, 41, 59, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --glass-shadow-hover: 0 24px 50px rgba(0, 0, 0, 0.6);
+  --text-dark: #ffffff;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --action-bg: #ffffff;
+  --action-text: #090a0f;
+}
+
+[data-theme="dark"] body::after {
+  opacity: 0;
+}
+
+[data-theme="dark"] .page-bg {
+  background: radial-gradient(circle at 35% -10%, #151d2f 0%, #090a0f 55%, #050608 100%);
+}
+
+[data-theme="dark"] .hero-dotted-wave {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 1.5px);
+}
+
+[data-theme="dark"] .about-minimalist-pill {
+  background: rgba(15, 23, 42, 0.25);
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="dark"] .about-pill-text {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .about-pill-text strong {
+  color: #ffffff;
+}

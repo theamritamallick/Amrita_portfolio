@@ -1177,3 +1177,203 @@
     font-size: 0.72rem;
   }
 }
+
+/* Theme Toggle Button in Top Feed Bar */
+.theme-toggle-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(50, 64, 79, 0.16);
+  background: #ffffff;
+  color: #32404f;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.theme-toggle-btn:hover {
+  border-color: #1a1a1a;
+  color: #1a1a1a;
+  background: #f5f5f4;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   STUDIO DARK THEME OVERRIDES ([data-theme="dark"])
+   ========================================= */
+[data-theme="dark"] .portfolio-sidebar {
+  background: transparent;
+  border-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+[data-theme="dark"] .sidebar-brand {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .brand-dot {
+  color: #3b82f6;
+  text-shadow: 0 0 16px rgba(59, 130, 246, 0.6);
+}
+
+[data-theme="dark"] .sidebar-role {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .sidebar-bio {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .sidebar-bio strong {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .sidebar-hand-card {
+  background: rgba(18, 24, 38, 0.85);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] .sidebar-hand-card:hover {
+  background: rgba(28, 36, 56, 0.95);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+[data-theme="dark"] .sidebar-hand-card .hand-icon-box {
+  background: #ffffff;
+  color: #090a0f;
+}
+
+[data-theme="dark"] .sidebar-hand-card .hand-control-title {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .sidebar-hand-card .hand-control-sub {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .sidebar-links-list li a,
+[data-theme="dark"] .sidebar-links-list li button {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .sidebar-links-list li a:hover,
+[data-theme="dark"] .sidebar-links-list li button:hover {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .sidebar-project-preview .preview-description {
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .sidebar-project-preview .preview-icon {
+  background: rgba(255, 255, 255, 0.08);
+  color: #60a5fa;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .sidebar-project-preview .preview-title {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .sidebar-project-preview .preview-tag {
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .feed-top-bar {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .feed-craft-tags {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .feed-craft-tags .dot {
+  color: #475569;
+}
+
+[data-theme="dark"] .feed-nav-link {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .feed-nav-link:hover {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .feed-nav-cta {
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="dark"] .feed-nav-cta:hover {
+  background: #ffffff;
+  color: #090a0f;
+  border-color: #ffffff;
+}
+
+[data-theme="dark"] .theme-toggle-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .theme-toggle-btn:hover {
+  background: #ffffff;
+  color: #090a0f;
+  border-color: #ffffff;
+}
+
+[data-theme="dark"] .project-media-wrapper {
+  background: #0d121c;
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .feed-project-card:hover .project-media-wrapper {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+[data-theme="dark"] .card-corner-badge {
+  color: #93c5fd;
+  background: rgba(30, 58, 138, 0.65);
+  border-color: rgba(147, 197, 253, 0.35);
+}
+
+[data-theme="dark"] .feed-project-card:hover .card-cta-pill:hover {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .caption-name {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .caption-desc {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .footer-feed {
+  border-top-color: rgba(255, 255, 255, 0.08);
+  color: #64748b;
+}
+
+@media (max-width: 900px) {
+  [data-theme="dark"] .portfolio-sidebar {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 0;
+    padding: 0 0 28px;
+  }
+
+  [data-theme="dark"] .caption-desc {
+    color: #94a3b8;
+  }
+}
