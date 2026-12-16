@@ -38,10 +38,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateActiveLink(id) {
       if (!id) return;
+      const sidebar = document.querySelector('.cs-toc-sidebar');
       tocLinks.forEach((link) => {
         const href = link.getAttribute('href');
         if (href === `#${id}`) {
           link.classList.add('is-active');
+          if (sidebar && window.matchMedia('(max-width: 767px)').matches) {
+            const targetLeft = link.offsetLeft - sidebar.clientWidth / 2 + link.clientWidth / 2;
+            sidebar.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+          }
         } else {
           link.classList.remove('is-active');
         }
@@ -108,5 +113,29 @@ document.addEventListener('DOMContentLoaded', () => {
       syncThemeIcon();
     });
   }
+
+  // 4. Floating Back-to-Top Button (appears after two screens of scroll)
+  const backTopBtn = document.createElement('button');
+  backTopBtn.type = 'button';
+  backTopBtn.className = 'cs-back-to-top';
+  backTopBtn.setAttribute('aria-label', 'Back to top');
+  backTopBtn.setAttribute('title', 'Back to top');
+  backTopBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>';
+  document.body.appendChild(backTopBtn);
+
+  function toggleBackToTop() {
+    if (window.scrollY > window.innerHeight * 1.8) {
+      backTopBtn.classList.add('is-visible');
+    } else {
+      backTopBtn.classList.remove('is-visible');
+    }
+  }
+
+  window.addEventListener('scroll', toggleBackToTop, { passive: true });
+  toggleBackToTop();
+
+  backTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
 });
 

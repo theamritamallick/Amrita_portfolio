@@ -7,6 +7,7 @@
  */
 
 (function () {
+  if (!window.matchMedia('(min-width: 768px)').matches) return;
   const container = document.getElementById('hero3dCanvasContainer');
   if (!container) return;
 
