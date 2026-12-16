@@ -1261,6 +1261,10 @@ body.editorial-case-study::after {
 }
 
 @media (max-width: 767px) {
+  .cs-hide-mobile {
+    display: none !important;
+  }
+
   .cs-top-bar {
     min-height: 53px;
     height: 53px;
