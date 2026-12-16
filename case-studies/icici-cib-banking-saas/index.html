@@ -39,13 +39,13 @@
     <aside class="cs-toc-sidebar" aria-label="Table of Contents">
       <ul class="cs-toc-list">
         <li><a href="#overview" class="cs-toc-link is-active">Overview</a></li>
+        <li><a href="#personas" class="cs-toc-link">Personas</a></li>
+        <li><a href="#scoping" class="cs-toc-link">Scoping</a></li>
         <li><a href="#modules" class="cs-toc-link">Modules</a></li>
         <li><a href="#fd-context" class="cs-toc-link">FD Context</a></li>
         <li><a href="#before-after" class="cs-toc-link">Before &amp; After</a></li>
         <li><a href="#cross-sell" class="cs-toc-link">Cross-Sell</a></li>
         <li><a href="#process" class="cs-toc-link">Process</a></li>
-        <li><a href="#personas" class="cs-toc-link">Personas</a></li>
-        <li><a href="#scoping" class="cs-toc-link">Scoping</a></li>
         <li><a href="#experience-gaps" class="cs-toc-link">Gaps</a></li>
         <li><a href="#ecosystem-impact" class="cs-toc-link">Impact</a></li>
       </ul>
@@ -114,6 +114,110 @@
 
         <div class="cs-media-card cs-hide-mobile">
           <img src="../../assets/images/CIB/Dashboardexplain.png" alt="Detailed dashboard breakdown of ICICI Corporate Internet Banking" />
+        </div>
+      </section>
+
+      <!-- USER PERSONAS -->
+      <section class="cs-section" id="personas">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">User Personas</span>
+        <h2 class="cs-section-heading">User Personas</h2>
+        <p class="cs-body-p">
+          There are 3 user personas that are to be specially noted in Corporate Internet Banking
+        </p>
+
+        <div class="cs-strategy-grid">
+          <div class="cs-callout-card">
+            <h4>MAKER</h4>
+            <ul class="cs-list">
+              <li>I am limited to the extent I can tackle the funds of an organisation.</li>
+              <li>I can initiate payments or other non-financial request in an organisation but I cannot approve payment request made by others.</li>
+              <li>As I am the maker of the request, my request has to go through a series of approvals before the funds are deducted from the business account.</li>
+            </ul>
+          </div>
+          <div class="cs-callout-card">
+            <h4>MAKER+CHECKER</h4>
+            <ul class="cs-list">
+              <li>I am NOT limited to the extent I can tackle the funds of an organisation. Though I am the working class of the company and still have to keep check and generate request, I am considered lower in rank than pure checker.</li>
+              <li>I can initiate payments or other non-financial request in an organisation and I can as well approve payment request made by others.</li>
+              <li>As I can be the maker of the request, my request has to go through a series of approvals by other Maker+Checker/Checker before the funds are deducted from the business account.</li>
+            </ul>
+          </div>
+          <div class="cs-callout-card">
+            <h4>PURE CHECKER</h4>
+            <ul class="cs-list">
+              <li>I am NOT limited to the extent I can tackle the funds of an organisation.</li>
+              <li>I don't initiate payments or other non-financial request in an organisation as I am on the upper management level and I can as well approve payment request made by others.</li>
+              <li>I don't initiate any requests. I am not the Maker in any scenario, I am only the Checker.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE SCOPING & EDGE CASES -->
+      <section class="cs-section" id="scoping">
+        <div class="cs-hairline"></div>
+        <span class="cs-section-kicker">Case Scoping</span>
+        <h2 class="cs-section-heading">Case Scoping</h2>
+        <p class="cs-body-p">
+          These 3 personas are inter-related in the following ways in FD creation ecosystem
+        </p>
+
+        <div class="cs-journey-grid">
+          <div class="cs-journey-box">
+            <h4>CASE 01</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node">Maker+Checker / Checker approves the creation</div>
+              <div class="cs-journey-node is-primary">FD account gets created</div>
+            </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 02</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node">Maker+Checker / Checker rejects the creation</div>
+              <div class="cs-journey-node">FD account does not gets created</div>
+            </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 03</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes a FD account</div>
+              <div class="cs-journey-node">Maker+Checker / Checker approves the closure</div>
+              <div class="cs-journey-node is-primary">FD account gets closed</div>
+            </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 04</h4>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes a FD account</div>
+              <div class="cs-journey-node">Maker+Checker / Checker rejects the closure</div>
+              <div class="cs-journey-node">FD account remains open</div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="cs-sub-heading" style="margin-top: 16px;">Edge cases in User Personas</h3>
+        <p class="cs-body-p">Sole Proprietor companies only have one user persona</p>
+
+        <div class="cs-journey-grid">
+          <div class="cs-journey-box">
+            <h4>CASE 05</h4>
+            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker initiates FD creation</div>
+              <div class="cs-journey-node is-primary">FD account gets created</div>
+            </div>
+          </div>
+          <div class="cs-journey-box">
+            <h4>CASE 06</h4>
+            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
+            <div class="cs-journey-nodes">
+              <div class="cs-journey-node">Maker closes FD account</div>
+              <div class="cs-journey-node is-primary">FD account gets closed</div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -360,110 +464,6 @@
         <div class="cs-callout-card" style="margin-top: 8px;">
           <h4>Context of Fixed Deposits in CIB</h4>
           <p>Before just showcasing just the designs let's give you more context on how fixed deposit are actually transacted for corporate business and how banks offer that</p>
-        </div>
-      </section>
-
-      <!-- SECTION 7: USER PERSONAS -->
-      <section class="cs-section" id="personas">
-        <div class="cs-hairline"></div>
-        <span class="cs-section-kicker">User Personas</span>
-        <h2 class="cs-section-heading">User Personas</h2>
-        <p class="cs-body-p">
-          There are 3 user personas that are to be specially noted in Corporate Internet Banking
-        </p>
-
-        <div class="cs-strategy-grid">
-          <div class="cs-callout-card">
-            <h4>MAKER</h4>
-            <ul class="cs-list">
-              <li>I am limited to the extent I can tackle the funds of an organisation.</li>
-              <li>I can initiate payments or other non-financial request in an organisation but I cannot approve payment request made by others.</li>
-              <li>As I am the maker of the request, my request has to go through a series of approvals before the funds are deducted from the business account.</li>
-            </ul>
-          </div>
-          <div class="cs-callout-card">
-            <h4>MAKER+CHECKER</h4>
-            <ul class="cs-list">
-              <li>I am NOT limited to the extent I can tackle the funds of an organisation. Though I am the working class of the company and still have to keep check and generate request, I am considered lower in rank than pure checker.</li>
-              <li>I can initiate payments or other non-financial request in an organisation and I can as well approve payment request made by others.</li>
-              <li>As I can be the maker of the request, my request has to go through a series of approvals by other Maker+Checker/Checker before the funds are deducted from the business account.</li>
-            </ul>
-          </div>
-          <div class="cs-callout-card">
-            <h4>PURE CHECKER</h4>
-            <ul class="cs-list">
-              <li>I am NOT limited to the extent I can tackle the funds of an organisation.</li>
-              <li>I don't initiate payments or other non-financial request in an organisation as I am on the upper management level and I can as well approve payment request made by others.</li>
-              <li>I don't initiate any requests. I am not the Maker in any scenario, I am only the Checker.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 8: CASE SCOPING & EDGE CASES -->
-      <section class="cs-section" id="scoping">
-        <div class="cs-hairline"></div>
-        <span class="cs-section-kicker">Case Scoping</span>
-        <h2 class="cs-section-heading">Case Scoping</h2>
-        <p class="cs-body-p">
-          These 3 personas are inter-related in the following ways in FD creation ecosystem
-        </p>
-
-        <div class="cs-journey-grid">
-          <div class="cs-journey-box">
-            <h4>CASE 01</h4>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker initiates FD creation</div>
-              <div class="cs-journey-node">Maker+Checker / Checker approves the creation</div>
-              <div class="cs-journey-node is-primary">FD account gets created</div>
-            </div>
-          </div>
-          <div class="cs-journey-box">
-            <h4>CASE 02</h4>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker initiates FD creation</div>
-              <div class="cs-journey-node">Maker+Checker / Checker rejects the creation</div>
-              <div class="cs-journey-node">FD account does not gets created</div>
-            </div>
-          </div>
-          <div class="cs-journey-box">
-            <h4>CASE 03</h4>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker closes a FD account</div>
-              <div class="cs-journey-node">Maker+Checker / Checker approves the closure</div>
-              <div class="cs-journey-node is-primary">FD account gets closed</div>
-            </div>
-          </div>
-          <div class="cs-journey-box">
-            <h4>CASE 04</h4>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker closes a FD account</div>
-              <div class="cs-journey-node">Maker+Checker / Checker rejects the closure</div>
-              <div class="cs-journey-node">FD account remains open</div>
-            </div>
-          </div>
-        </div>
-
-        <h3 class="cs-sub-heading" style="margin-top: 16px;">Edge cases in User Personas</h3>
-        <p class="cs-body-p">Sole Proprietor companies only have one user persona</p>
-
-        <div class="cs-journey-grid">
-          <div class="cs-journey-box">
-            <h4>CASE 05</h4>
-            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker initiates FD creation</div>
-              <div class="cs-journey-node is-primary">FD account gets created</div>
-            </div>
-          </div>
-          <div class="cs-journey-box">
-            <h4>CASE 06</h4>
-            <p class="cs-insight-desc">In case the Maker is a sole proprietor of the company (No approval process)</p>
-            <div class="cs-journey-nodes">
-              <div class="cs-journey-node">Maker closes FD account</div>
-              <div class="cs-journey-node is-primary">FD account gets closed</div>
-            </div>
-          </div>
         </div>
       </section>
 
