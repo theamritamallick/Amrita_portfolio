@@ -1365,45 +1365,75 @@ body.editorial-case-study::after {
   }
 }
 
-/* Skimmable Impact Tiles (Top description + Bold bottom anchor) */
+/* Skimmable Impact Tiles (Single-row crisp white cards) */
 .cs-impact-cards-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
 }
 
 .cs-impact-tile {
-  background: var(--cs-surface);
-  border: 1px solid var(--cs-border);
-  border-radius: 16px;
-  padding: 24px;
-  min-height: 190px;
+  background: #ffffff;
+  color: #1a1a1a;
+  border: 1px solid rgba(26, 26, 26, 0.1);
+  border-radius: 14px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .cs-impact-tile:hover {
-  border-color: var(--cs-border-strong);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
 }
 
-.cs-impact-tile-desc {
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--cs-text-body);
-  margin: 0;
+.cs-impact-tile-head {
+  padding: 16px 18px 14px;
+  border-bottom: 1px dashed rgba(26, 26, 26, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cs-impact-tile-num {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e65f2e;
 }
 
 .cs-impact-tile-anchor {
   font-family: var(--font-sans);
-  font-size: clamp(1.75rem, 2.5vw, 2.25rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
-  color: var(--cs-text-main);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #141414;
+}
+
+.cs-impact-tile-body {
+  padding: 16px 18px 18px;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+}
+
+.cs-impact-tile-desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #4b5563;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .cs-impact-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 600px) {
@@ -1412,8 +1442,11 @@ body.editorial-case-study::after {
     gap: 12px;
   }
 
-  .cs-impact-tile {
-    min-height: 150px;
-    padding: 20px;
+  .cs-impact-tile-head {
+    padding: 14px 16px 12px;
+  }
+
+  .cs-impact-tile-body {
+    padding: 14px 16px 16px;
   }
 }
