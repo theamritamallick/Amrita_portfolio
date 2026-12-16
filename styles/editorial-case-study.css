@@ -1364,3 +1364,56 @@ body.editorial-case-study::after {
     gap: 12px;
   }
 }
+
+/* Skimmable Impact Tiles (Top description + Bold bottom anchor) */
+.cs-impact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cs-impact-tile {
+  background: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 16px;
+  padding: 24px;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-impact-tile:hover {
+  border-color: var(--cs-border-strong);
+  transform: translateY(-2px);
+}
+
+.cs-impact-tile-desc {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--cs-text-body);
+  margin: 0;
+}
+
+.cs-impact-tile-anchor {
+  font-family: var(--font-sans);
+  font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--cs-text-main);
+}
+
+@media (max-width: 600px) {
+  .cs-impact-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cs-impact-tile {
+    min-height: 150px;
+    padding: 20px;
+  }
+}
