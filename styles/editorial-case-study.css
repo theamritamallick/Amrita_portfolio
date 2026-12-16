@@ -623,6 +623,15 @@ body.editorial-case-study::after {
   display: block;
 }
 
+/* Keep tall case-study screen images within a single viewport height without cropping */
+body.cs-fit-viewport .cs-media-card img {
+  width: auto;
+  max-width: 100%;
+  max-height: 76vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
 .cs-media-caption {
   padding: 12px 16px;
   font-size: 13.5px;
