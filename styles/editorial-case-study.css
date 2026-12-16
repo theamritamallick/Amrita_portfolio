@@ -413,6 +413,13 @@ body.editorial-case-study::after {
   align-items: flex-start;
 }
 
+.cs-metrics-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
 .cs-metric-col {
   display: flex;
   flex-direction: column;
@@ -802,6 +809,11 @@ body.editorial-case-study::after {
   .cs-metrics-grid {
     flex-wrap: wrap;
     gap: 24px 32px;
+  }
+
+  .cs-metrics-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 16px;
   }
 
   .cs-metric-number {
