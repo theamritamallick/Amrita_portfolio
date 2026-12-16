@@ -1439,18 +1439,34 @@ body.cs-fit-viewport .cs-media-card img {
   margin: 0;
 }
 
-/* Gap Split Card: Text on Left, Screen Image on Right */
+/* Gap Split Row: Borderless, Text on Left, Screen Image on Right */
 .cs-gap-split {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  gap: 24px;
+  gap: 32px;
   align-items: center;
+  padding: 20px 0;
+}
+
+.cs-gap-split h4 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--cs-text-main);
+  margin: 0 0 10px;
+}
+
+.cs-gap-split p {
+  font-size: 0.96rem;
+  color: var(--cs-text-body);
+  line-height: 1.6;
+  margin: 0 0 12px;
 }
 
 @media (max-width: 820px) {
   .cs-gap-split {
     grid-template-columns: 1fr;
     gap: 18px;
+    padding: 12px 0;
   }
 }
 
